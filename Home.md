@@ -6,9 +6,9 @@ Intro text...
 
 ## Food Standards Agency
 
-[Insert a brief overview of the project]
-
 ### Incident Management Service Discovery
+
+[Insert a brief overview of the project]
 
 [D1:S1](FSA-IMS-Discovery-1-Sprint-1) (15/07/19 - 19/07/19)
 
