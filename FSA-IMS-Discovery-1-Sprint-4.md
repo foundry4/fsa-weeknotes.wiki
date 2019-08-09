@@ -49,4 +49,4 @@ We've got a really busy week coming up for the team. The headlines are:
 
 Our goal for the end of next week is to complete the research and analysis, as well as, get the majority of it written up so we can start to playback key recommendations in the final sprint (6). 
 
-This is going to keep the team **very** busy so we'll need to provide the team with tactical deployments of healthy* snacks throughout the week (*and probably some unhealthy ones too...). 
+This is going to keep the team **very** busy so we'll need to provide the team with tactical deployments of healthy* snacks throughout the week (*and probably some less healthy ones too). 
