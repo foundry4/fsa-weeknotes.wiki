@@ -1,5 +1,3 @@
-# D1:S2 (22/07/19 - 26/07/19)
-
 **Tl;dr**: Awesome progress from the team | Top-notch engagement and collaboration with the users | Show & tell technical teething issues (but good content) | Unbearable heat (#AllTheShorts) | Show & tell: [Slides](/irs-discovery-show-&-tell-2.pdf) & [Video](https://vimeo.com/350281671).
 
 ## This week
