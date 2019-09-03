@@ -1,6 +1,6 @@
 # D1:S4 (05/08/19 - 09/08/19)
 
-**Tl;dr**: Mid-point review held to playback key pain points and begin to identify potential opportunities | External research being lined up for next week | Tech & data findings validated | Busy week coming up to try and finish the research & analysis and get the majority of the write-up complete | Show & tell: [Slides](/irs-discovery-show-&-tell-4.pdf) & [Video](https://vimeo.com/352918535).
+**Tl;dr**: Mid-point review held to playback key pain points and begin to identify potential opportunities | External research being lined up for next week | Tech & data findings validated | Busy week coming up to try and finish the research & analysis and get the majority of the write-up complete | Show & tell: [Slides](https://fsa-incidents.herokuapp.com/irs-discovery-show-&-tell-4.pdf) & [Video](https://vimeo.com/352918535).
 
 ## This week
 
