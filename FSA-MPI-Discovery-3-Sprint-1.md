@@ -1,6 +1,6 @@
 # D3:S1 (19/08/19 - 23/08/19)
 
-[Watch the Show and Tell](/show-and-tells#sprint-1-19-jul-2019-23-aug)
+[Watch the Show and Tell](http://fsa-timesheeting.herokuapp.com/show-and-tells#sprint-1-19-jul-2019-23-aug)
 
 ## This week (19-23 Aug)
 The team landed in the FSA's York offices at Foss House on Tuesday and we dived straight into a walkthrough of the timesheeting entry processes. It was a great introduction to the hows and whys of the service (including the historical context), and set us up with a good sense of what we want to investigate over the coming weeks.  
