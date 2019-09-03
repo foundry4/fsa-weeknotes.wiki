@@ -1,7 +1,5 @@
 # FSA weeknotes
 
-## Welcome!
-
 Every week, our Delivery Managers write up a short _weeknote_ to say what they've been up that week and what's planned for the next. It's our way of working in the open to keep everyone informed about progress and what we're learning as we go.
 
 _NB: We have a few [rules](rules) to ensure we remain mindful of what we're posting in the open._
