@@ -4,7 +4,7 @@ Every week, our Delivery Managers write up a short _weeknote_ to say what they'v
 
 _NB: We have a few [rules](rules) to ensure we remain mindful of what we're posting in the open._
 
-## Incident Management Service: Discovery
+## Incident Management: Discovery
 
 The Incidents Management Service **detects, prevents, receives, investigates and manages** incidents following an actual or potential threat to the safety, quality or integrity of food and/or animal feed.
 
@@ -16,13 +16,15 @@ The Incidents Management Service **detects, prevents, receives, investigates and
 
 [D1:S4](FSA-IMS-Discovery-1-Sprint-4) (05/08/19 - 09/08/19)
 
+[D1:S5](FSA-IMS-Discovery-1-Sprint-5) (12/08/19 - 16/08/19)
 
+[D1:S6](FSA-IMS-Discovery-1-Sprint-6) (19/08/19 - 30/08/19)
 
-## Incident Management Service: Alpha
+## Incident Management: Alpha
 
 A1:S1 (Starting on 16/09/19)
 
-## HR & Finance Service: Discovery
+## HR & Finance: Discovery
 
 [D2:S1](FSA-HRF-Discovery-2-Sprint-1) (02/09/19 - 06/09/19)
 
