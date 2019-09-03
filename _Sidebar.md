@@ -15,6 +15,7 @@
 **Meat Plant Inspections: Discovery**
 - [D3:S1](FSA-MPI-Discovery-3-Sprint-1)
 - [D3:S2](FSA-MPI-Discovery-3-Sprint-2)
+- D3:S3 (Coming on 6th Sept)
 
 **Food Business Registration: Discovery**
 
