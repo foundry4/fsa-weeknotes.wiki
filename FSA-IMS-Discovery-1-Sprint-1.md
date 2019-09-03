@@ -1,6 +1,6 @@
-## D1:S1 (15/07/19 - 19/07/19)
+# D1:S1 (15/07/19 - 19/07/19)
 
-### This week
+## This week
 The first week has been the usual blur of meet & greets and information overload. But it's fair to say that everyone has been extremely forthcoming and enthusiastic about the discovery. The existing project team have been very accommodating in lining up initial user research sessions for us. They even managed to arrange security passes for the team on day 1 (which isn't often the case and really helps get the team off to a flying start).
 
 We've managed to meet most of the key internal users: 
@@ -17,7 +17,7 @@ This has allowed us to gleam a lot of early insights into pain points and opport
 - There is a strong desire to deliver a more joined-up/collaborative service across the teams and external users of the service and data.
 - The forthcoming EU exit is driving a lot of work within the agency and must be factored into plans to ensure the service continues to deliver the mission of **'Food we can trust'**.
 
-### Next week
+## Next week
 Next week will be focused on taking what we've learnt from week 1, synthesising and consolidating so we can start playing them back to users ASAP. Now we've met many of the key internal people, and we have some segments forming for externals, we will create a user engagement plan for the coming sprints to line up the relevant detailed research sessions.
 
 We've planned a technology & data mapping session on Tuesday afternoon that will pull together a number of users from across the service to help us get our heads round all the data flowing through the relevant systems. We'll also be drafting the first pass of the service journey that we'll overlay with the user segments; further cementing our understanding of the service.
