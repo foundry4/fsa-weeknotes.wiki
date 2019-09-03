@@ -1,10 +1,10 @@
 # FSA weeknotes
 
-Every week, our Delivery Managers write up a short _weeknote_ to say what they've been up that week and what's planned for the next. It's our way of working in the open to keep everyone informed about progress and what we're learning as we go.
+Every week, our Delivery Managers write up a short _weeknote_ to say what their team has been up that week and what's planned for the next. It's our way of working in the open to keep everyone informed about progress and what we're learning as we go.
 
-_NB: We have a few [rules](Weeknote-rules) to ensure we remain mindful of what we're posting in the open._
+NB: We have a few [rules](Weeknote-rules) to ensure we remain mindful of what we're posting in the open.
 
-## Incident Management
+## Incidents Management
 
 The Incidents Management Service **detects, prevents, receives, investigates and manages** incidents following an actual or potential threat to the safety, quality or integrity of food and/or animal feed.
 
@@ -27,11 +27,17 @@ The Incidents Management Service **detects, prevents, receives, investigates and
 A1:S1 (Coming on 20th Sept)
 
 ## HR & Finance
+
+The HR & Finance Service provide human resource and financial management services for the Food Standards Agency.
+
 ### Discovery
 
 D2:S1 (Coming on 6th Sept)
 
 ## Meat Plant Inspections
+
+The Meat Plant Inspections Service goes into meat plants (E.g. Abattoirs) to conduct inspections of how the meat is being prepared to ensure standards are being upheld and the food is safe for UK consumers. 
+
 ### Discovery
 
 [D3:S1](FSA-MPI-Discovery-3-Sprint-1) (19/08/19 - 23/08/19)
@@ -41,6 +47,9 @@ D2:S1 (Coming on 6th Sept)
 D3:S3 (Coming on 6th Sept)
 
 ## Food Business Registration
+
+The Food Business Registration Service signposts people to Council services where they can register a business if you want to carry out any ‘food operations’. It is currently run from [GOV.UK](https://www.gov.uk/food-business-registration). 
+
 ### Discovery
 
 D4:S1 (Coming on 16th Sept)
