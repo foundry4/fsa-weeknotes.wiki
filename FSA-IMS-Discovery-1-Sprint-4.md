@@ -1,8 +1,8 @@
-## D1:S4 (05/08/19 - 09/08/19)
+# D1:S4 (05/08/19 - 09/08/19)
 
-**Tl;dr**: Mid-point review held to playback key pain points and begin to identify potential opportunities | External research being lined up for next week | Tech & data findings validated | Busy week coming up to try and finish the research & analysis and get the majority of the write-up complete | Show & tell: [Slides]() & [Video](https://vimeo.com/352918535).
+**Tl;dr**: Mid-point review held to playback key pain points and begin to identify potential opportunities | External research being lined up for next week | Tech & data findings validated | Busy week coming up to try and finish the research & analysis and get the majority of the write-up complete | Show & tell: [Slides](/irs-discovery-show-&-tell-4.pdf) & [Video](https://vimeo.com/352918535).
 
-### This week
+## This week
 
 Having got over the mid-point hump of the discovery, we held a review session with the heads of service to playback the pain point themes we've found from the research and analysis. Here are the headlines:
 - Service providers **can’t collaborate efficiently**.
@@ -33,7 +33,7 @@ On the tech & data side of things, we have mostly analysed and documented all th
 
 And finally, **Kudos** goes out this week to Lloyd for running a great Zendesk session, Richard for pulling together the legislation overview, Paul for getting us access to guest Wi-Fi at Clive House and Paul & Beth for helping us find external service users to interview.
 
-### Next week
+## Next week
 We've got a really busy week coming up for the team. The headlines are: 
 - Complete user research with external service providers and service users
 - Create ‘full service’ pain points and opportunities view
