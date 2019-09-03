@@ -22,19 +22,21 @@ The Incidents Management Service **detects, prevents, receives, investigates and
 
 ## Incident Management: Alpha
 
-A1:S1 (Starting on 16/09/19)
+A1:S1 (Coming on 20th Sept)
 
 ## HR & Finance: Discovery
 
-[D2:S1](FSA-HRF-Discovery-2-Sprint-1) (02/09/19 - 06/09/19)
+D2:S1 (Coming on 6th Sept)
 
 ## Meat Plant Inspections: Discovery
 
 [D3:S1](FSA-MPI-Discovery-3-Sprint-1) (19/08/19 - 23/08/19)
 
-[D3:S2](FSA-MPI-Discovery-3-Sprint-1) (27/09/19 - 30/08/19)
+[D3:S2](FSA-MPI-Discovery-3-Sprint-2) (27/09/19 - 30/08/19)
+
+D3:S3 (Coming on 6th Sept)
 
 ## Food Business Registration: Discovery
 
-D4:S1 (Starting on 16/09/19)
+D4:S1 (Coming on 16th Sept)
 
