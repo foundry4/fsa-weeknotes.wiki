@@ -29,7 +29,7 @@ From the outset, we've been heartened by the warm welcome we've received, and th
 
 While some of the timesheet data users are office-based, those who provide or check and approve the timesheets are field-based. Next week we're gearing up for **site visits** (29 Aug, ~~3~~ 4 Sep) to hear from them. 
 
-We'll also be reaching out across the business for participants to join the **service design workshop** (date to be confirmed). [Let us know](/team) if you'd like to take part, or want to suggest someone who should be there.
+We'll also be reaching out across the business for participants to join the **service design workshop** (date to be confirmed). [Let us know](http://fsa-timesheeting.herokuapp.com/team) if you'd like to take part, or want to suggest someone who should be there.
 
 Some of the related and other activities we'll be doing next week include: 
 - Prepare user interviews and observation sheets for site visits 
@@ -41,4 +41,4 @@ Some of the related and other activities we'll be doing next week include:
 
 As we reach the midpoint of the discovery at the end of week 2, we hope to have a full overview of the systems and data that relate to the timesheeting service; well-defined user segments including key activities; draft user and service experience journeys; have started validating and surfacing pain points and opportunities through field observation and further interviews. 
 
-It's a short week with the bank holiday plus a day out on-site. It's going to be tight pulling together the field research findings with other bits we're working ahead of the [show and tell](/show-and-tells), but there's sure to be plenty to share and discuss next Friday. 
+It's a short week with the bank holiday plus a day out on-site. It's going to be tight pulling together the field research findings with other bits we're working ahead of the [show and tell](http://fsa-timesheeting.herokuapp.com/show-and-tells), but there's sure to be plenty to share and discuss next Friday. 
