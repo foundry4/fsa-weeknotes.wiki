@@ -36,7 +36,7 @@ D2:S1 (Coming on 6th Sept)
 
 ## Meat Plant Inspections
 
-The Meat Plant Inspections Service goes into meat plants (E.g. Abattoirs) to conduct inspections of how the meat is being prepared to ensure standards are being upheld and the food is safe for UK consumers. 
+The Meat Plant Inspections Service goes into meat plants (E.g. Abattoirs) to conduct inspections of how the meat is being prepared to ensure standards are being upheld and the food is safe for UK consumers. The timesheeting service helps the FSA pay for and recover costs of inspection duties carried out at the meat plants.
 
 ### Discovery
 
