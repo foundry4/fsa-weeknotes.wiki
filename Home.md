@@ -24,7 +24,7 @@ The Incidents Management Service **detects, prevents, receives, investigates and
 
 ### Alpha
 
-A1:S1 (Coming on 20th Sept)
+A1:S1 
 
 ## HR & Finance
 
@@ -32,7 +32,7 @@ The HR & Finance Service provide human resource and financial management service
 
 ### Discovery
 
-D2:S1 (Coming on 6th Sept)
+[D2:S2] (FSA-HR-Finance-2-Sprint-2) (02/01/19 - 06/09/19)
 
 ## Meat Plant Inspections
 
