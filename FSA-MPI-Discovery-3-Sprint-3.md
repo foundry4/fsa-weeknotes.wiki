@@ -4,7 +4,7 @@ Show & Tell: [Slides](https://docs.google.com/presentation/d/1kF-H0e1M_efFDAaTpN
 
 ## This week (2-6 Sep)
 
-This week we've been validating our discovery findings and testing theories and understanding with a broader community of stakeholders. That's helping to clarify the practical options to take into a next stage. 
+This week we've been validating our discovery findings and testing understanding and ideas for improvement with a broader community of stakeholders. That's helping to clarify the practical options to take into a next stage. 
 
 The service mapping workshop on Tuesday was the perfect place to bring users from across the service journey together. It's helped us build up a joined-up picture from the pieces we'd been collecting over the first two weeks, as well as reveal the gaps we still need to plug. We picked up some valuable insights from across Field Ops, Finance, HR and IT. 
 
