@@ -1,6 +1,6 @@
 # D3:S3 (02/09/19 - 06/09/19)
 
-Show & Tell: [Slides](https://docs.google.com/presentation/d/1kF-H0e1M_efFDAaTpNdJZlnwD4b5TiVI86s8oaDKpcY/edit?usp=sharing) & [Video to follow]
+Show & Tell: [Slides](https://docs.google.com/presentation/d/1kF-H0e1M_efFDAaTpNdJZlnwD4b5TiVI86s8oaDKpcY/edit?usp=sharing) & [Video](https://vimeo.com/356876873)
 
 ## This week (2-6 Sep)
 
