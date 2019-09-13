@@ -4,25 +4,25 @@ Following a brief pause between sprints one and two, the HR & Finance Discovery 
 
 This week we’ve met with a number of key stakeholders across Finance, HR and IT, including;
 
-Service Owners
-Product Owners
-Subject Matter Experts
-CSU representatives
-DDAT representatives
+* Service Owners
+* Product Owners
+* Subject Matter Experts
+* CSU representatives
+* DDAT representatives
 
 And we have run workshops on the following subject areas;
 
-FSA data and security (data sources, data management etc)
-Financial reporting  (forecasting vs actuals, reporting tools etc)
-Payroll (Gross to net checklist / month end, year end, mid month payruns, overtime, expenses, pensions etc)
-HR: People & Organisation Change (joiners, leavers, change of working patterns etc)
+* FSA data and security (data sources, data management etc)
+* Financial reporting  (forecasting vs actuals, reporting tools etc)
+* Payroll (Gross to net checklist / month end, year end, mid month payruns, overtime, expenses, pensions etc)
+* HR: People & Organisation Change (joiners, leavers, change of working patterns etc)
 
 The sessions this week have given us an early view of some of the challenges that currently exist;
 
-High volume of manual processing required in order to complete tasks 
-A significant number of work arounds currently exist to mitigate capabilities that are either not currently being used in iTrent or don’t exist at all
-A significant volume of potentially preventable enquiries are being received into HR
-Some processes might be better served if handled by a single team (e.g. new starter process) 
+* High volume of manual processing required in order to complete tasks 
+* A significant number of work arounds currently exist to mitigate capabilities that are either not currently being used in iTrent or don’t exist at all
+* A significant volume of potentially preventable enquiries are being received into HR
+* Some processes might be better served if handled by a single team (e.g. new starter process) 
 
 Everybody we’ve met with has been very accommodating and supportive so a big thank you to everyone who’s been involved so far. 
 
