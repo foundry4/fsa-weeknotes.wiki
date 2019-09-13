@@ -25,9 +25,9 @@ For any subsequent Alpha phase, there are two key areas to test against to begin
 
 This week we've also issued surveys across Field Ops staff, contractors and managers to start wider (field) testing of our findings and the recommendations that are based on them. The early responses are proving fascinating and will really help inform any prototyping and service re-design that may be carried out in the next stage. 
 
-For now, and to bring this stage to a close, we give **kudos** to all the people at the FSA - as well as contractors out there in the field - who have been involved with the timesheeting discovery. The Field Ops and backoffice staff have been full of wisdom and experience, and the project support we've received from CBI and DDAT has been vital to make progress in such a short window.  
+For now, and to bring this stage to a close, we give **kudos** to all the people at the FSA - as well as contractors out there in the field - who have been involved with the timesheeting discovery. The Field Ops and backoffice staff have been full of wisdom, experience and generosity of spirit, and the project support we've received from CBI and DDAT has been vital to make progress in such a short window.  
 
-This has been a fascinating journey of discovery for the team. We hope our fresh (and widely opened) eyes on the service have helped give some clear options to realise some benefits for all the users across the operation.
+This has been a fascinating journey of discovery for the team. We hope our fresh (and widely opened) eyes on the service have helped give some clear options for the FSA to realise benefits for all users across the operation.
 
 ## Moving forward
 Time for the Timesheeting Discovery has now run out. While discussions and decisions are being made on the suggested options to take forward to an Alpha, we've got a bit of wrap-up to do:
