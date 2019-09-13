@@ -3,7 +3,7 @@
 Show & Tell: [Slides](https://docs.google.com/presentation/d/1qUDSXveYpHuk_gFM2yqSP3tp-SvKpRcryThoixaiNzc/edit?usp=sharing) & [Video](https://vimeo.com/359806339)
 
 ## This week (9-13 Sep)
-We moved out of Foss House this week, heading across the bridge to Mallard. It was strange not being among FSA friends, though our new neighbours were also lovely. The last week of Discovery has been mostly about consolidating our research and analysis, and the final write-up. We've did our final Show & Tell to present findings and recommendations earlier today. 
+We moved out of Foss House this week, heading across the bridge to Mallard. It was strange not being among FSA friends, though our new neighbours were also lovely. The last week of Discovery has been mostly about consolidating our research and analysis, and the final write-up. We did our final Show & Tell to present findings and recommendations earlier today. 
 
 The main themes in our findings - which reinforce previous research projects - are that: 
 * Connectivity and system access slow down entering and reviewing timesheets 
