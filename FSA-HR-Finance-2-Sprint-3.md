@@ -1,6 +1,6 @@
 # This week
 
-It’s been another intense but good week as we continue to grow our understanding of the HR & Finance operations. We’ve run four user journey workshops, have drafted around a dozen user personas and have begun formulating some “how might we” statements to start to focus our thinking a bit more on how we might approach some of the pain points you’ve shared with us.  
+It’s been another intense but good week as we continue to grow our understanding of the HR & Finance operations. We’ve run four user journey workshops, have drafted around a dozen user personas and have begun formulating some “how might we” statements to start to focus our thinking a bit more on how we might approach some of the pain points you’ve shared with us. We've even squeezed in a visit to Clive House in London to meet with some of our stakeholders and map out end user journeys in iTrent.
 
 We had our first show and tell this week. Thanks to everyone who attended, we hope you found it informative / useful and look forward to seeing you again next week! The team certainly enjoyed the opportunity to engage with a broader audience and share what we’ve been doing. 
 
