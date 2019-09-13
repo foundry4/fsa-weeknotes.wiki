@@ -10,7 +10,7 @@
 
 **HR & Finance**
 
-- [D2:S1] (FSA-MPI-Discovery-2-Sprint-2)
+- [D2:S1] 
 
 **Meat Plant Inspections**
 
