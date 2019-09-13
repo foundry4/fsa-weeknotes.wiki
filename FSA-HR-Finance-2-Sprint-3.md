@@ -6,7 +6,7 @@ We had our first show and tell this week. Thanks to everyone who attended, we ho
 
 The show and tell was followed up with out first sprint retrospective - where we discuss what has worked well so far and what we can improve - and have agreed on two or three improvements that we’ll incorporate in our ways of working over the next three weeks which is the main purpose of a sprint retrospective.
 
-I couldn’t write this week note and not imention meeting invites! We’ve been working closely with CSU and IT to get these right - thank you for your continued patience whilst this happens as we know it has caused a barrage of meeting invites being received into your inbox. Onwards and upwards!
+I couldn’t write this week note and not mention meeting invites! We’ve been working closely with CSU and IT to get these right - thank you for your continued patience whilst this happens as we know it has caused a barrage of meeting invites being received into your inbox. Onwards and upwards!
 
 # Next week
 
