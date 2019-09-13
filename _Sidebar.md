@@ -10,7 +10,7 @@
 
 **HR & Finance**
 
-- [D2:S1] 
+- [D2:S1](FSA-HR-Finance-2-Sprint-2)
 
 **Meat Plant Inspections**
 
