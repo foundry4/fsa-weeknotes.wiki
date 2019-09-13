@@ -38,15 +38,17 @@ The HR & Finance Service provide human resource and financial management service
 
 ## Meat Plant Inspections
 
-The Meat Plant Inspections Service goes into meat plants (E.g. Abattoirs) to conduct inspections of how the meat is being prepared to ensure standards are being upheld and the food is safe for UK consumers. The timesheeting service helps the FSA pay for and recover costs of inspection duties carried out at the meat plants.
+The timesheeting service helps the FSA capture time and activity related to inspection duties carried out at the meat plants, which is used to ensure they are accurately charged and paid for.
 
 ### Discovery
 
 [D3:S1](FSA-MPI-Discovery-3-Sprint-1) (19/08/19 - 23/08/19)
 
-[D3:S2](FSA-MPI-Discovery-3-Sprint-2) (27/09/19 - 30/08/19)
+[D3:S2](FSA-MPI-Discovery-3-Sprint-2) (27/89/19 - 30/08/19)
 
-D3:S3 (Coming on 6th Sept)
+[D3:S3](FSA-MPI-Discovery-3-Sprint-3) (02/09/19 - 06/09/19)
+
+[D3:S4](FSA-MPI-Discovery-3-Sprint-4) (09/09/19 - 13/09/19)
 
 ## Food Business Registration
 
