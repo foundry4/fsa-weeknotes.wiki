@@ -22,4 +22,4 @@
 
 **Food Business Registration**
 
-- [D4:S1] (FSA-RAFB-Discovery-4-Sprint-1)
+- [D4:S1](FSA-RAFB-Discovery-4-Sprint-1)
