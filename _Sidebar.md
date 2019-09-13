@@ -10,7 +10,7 @@
 
 **HR & Finance**
 
-- [D2:S1] (https://github.com/notbinary/fsa-weeknotes/wiki/FSA-HR-Finance-2-Sprint-2)
+- [D2:S1] (FSA-MPI-Discovery-2-Sprint-2)
 
 **Meat Plant Inspections**
 
