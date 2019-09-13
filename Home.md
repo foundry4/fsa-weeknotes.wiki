@@ -33,6 +33,7 @@ The HR & Finance Service provide human resource and financial management service
 ### Discovery
 
 [D2:S2](FSA-HR-Finance-2-Sprint-2) (02/09/19 - 06/09/19)
+
 [D2:S3](FSA-HR-Finance-2-Sprint-3) (09/09/19 - 13/09/19)
 
 ## Meat Plant Inspections
