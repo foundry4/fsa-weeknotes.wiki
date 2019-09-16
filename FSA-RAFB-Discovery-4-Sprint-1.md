@@ -12,6 +12,7 @@ We’ve drafted an ‘as is’ service blueprint outline – thanks to insight f
 * GOV.UK PDF generation isn’t working for this journey, meaning the FBO cannot successfully complete the transaction through the digital route
 * The journey for an FBO to find where to register their business is convoluted, and frequently FBOs are directed to the incorrect next step
 * The content surrounding the journey is presented multiple times but not always in the clearest order or format
+
 It also clarifies that the registration service is actually provided by local authorities, with support from GDS and FSA in the shape of systems and guidelines.
 
 We’ve also had positive discussions about the boundaries of our scope – given it’s a 4-week discovery, we’re all keen to make sure we deliver the must-haves. You can view the [result of those discussions here](https://docs.google.com/document/d/1lfskXYBrQ_R29SU8Yl0T1mXY-BApGjl35IKdV0cQC1Q/edit?usp=sharing). Many thanks go to our PO, Alison, who will be away for the next two weeks and rejoining us for the final week of the discovery. Also thanks to Stephen Blackmore, for feeding learnings from the Incidents discovery into our work. 
