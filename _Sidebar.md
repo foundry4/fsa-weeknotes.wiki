@@ -19,7 +19,7 @@
 - [D3:S2](FSA-MPI-Discovery-3-Sprint-2)
 - [D3:S3](FSA-MPI-Discovery-3-Sprint-3)
 - [D3:S4](FSA-MPI-Discovery-3-Sprint-4)
-- D3:S5(coming 20 Sep)
+- D3:S5 (coming 20 Sep)
 
 **Food Business Registration**
 
