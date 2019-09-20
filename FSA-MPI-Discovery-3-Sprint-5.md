@@ -4,7 +4,7 @@ Show & Tell: [Slides](https://docs.google.com/presentation/d/15YGdisqd0_z3kxGtML
 
 It's been a bonus discovery week for the Timesheeting team. We've been able to use this time to take stock and explore practically how the discovery research may be implemented. 
 
-A 'potential / to-be' user journey mapping session early in the week gave us a chance to do some thinking out loud, to synthesise and explore options based on the recommendations put forward last week, and to build a shared understanding of the essential pain points and service opportunities. 
+A 'potential / to-be' user journey mapping session early in the week gave us a chance to do some thinking out loud, to synthesise and explore options based on the recommendations put forward last week, and to build on a shared understanding of the essential pain points and service opportunities. 
 
 Considering what the service _could be like_ has helped bring focus to both Statement of Resource planning and rota management as processes that - while adjacent to the core of timesheeting - do warrant further investigation to help design a holistically better integrated service. 
 
