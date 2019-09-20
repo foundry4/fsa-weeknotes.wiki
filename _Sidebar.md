@@ -6,7 +6,7 @@
 - [D1:S4](FSA-IMS-Discovery-1-Sprint-4)
 - [D1:S5](FSA-IMS-Discovery-1-Sprint-5)
 - [D1:S6](FSA-IMS-Discovery-1-Sprint-6)
-- A1:S1 (Coming on 20th Sept)
+- [P1:S1](FSA-IMS-Prototyping-1-Sprint-1)
 
 **HR & Finance**
 
