@@ -12,7 +12,7 @@ We've also had a phenomenal response to the surveys we sent out. Around two-thir
 
 The service blueprint review that also took place this week has helped make sure that our representation of how timesheeting fits into the business is accurate and complete. The feedback from Finance and Field Ops - who went through it "with a fine toothed comb" - has been excellent, and has helped clarify details for future service design and development. 
 
-# Wrapping up 
+# Next week (23-30 Sep)
 
 Next week is all about closing the discovery loop and doing final sense-checking of our recommendations with various contributors, particularly on the technology side. The extra research and analysis we've done this week also needs to be reincorporated into the report wiki and service blueprint. 
 
