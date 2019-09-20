@@ -2,7 +2,7 @@ We write project #weeknotes to think out loud, to share our learnings with our c
 
 ### The rules
 1. **Stay in your lane**. Project weeknotes should be focused on the project not anything else interesting that may or may not have happened. In-jokes are out.
-2. Keep them conversational and **friendly but professional**. A good discipline is to write them as if for an audience of one stakeholder rather than a vague 'public'.
+2. Keep them **conversational and friendly but professional**. A good discipline is to write them as if for an audience of one stakeholder rather than a vague 'public'.
 3. **Don't name individuals without their permission**. Just because we favour working in the open doesn't mean everybody does.
 4. **Celebrate successes and acknowledge challenges** - but avoid blame. If it isn't something you would be prepared for someone else to write about your work don't publish.
 5. Wherever possible link to other resources, inspirations, conversations and particularly to other weeknotes. We support an **Internet of Links**. 
