@@ -1,4 +1,4 @@
-Show & Tell: [Slides](https://docs.google.com/presentation/d/15YGdisqd0_z3kxGtMLtx_LIx8eZA1Hco741a5oC0MPQ/edit?usp=sharing) & [Video](https://vimeo.com/notbinary)
+Show & Tell: [Slides](https://docs.google.com/presentation/d/15YGdisqd0_z3kxGtMLtx_LIx8eZA1Hco741a5oC0MPQ/edit?usp=sharing) & [Video](https://vimeo.com/361345160)
 
 # This week (16-20 Sep)
 
