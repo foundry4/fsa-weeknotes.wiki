@@ -22,9 +22,9 @@ The Incidents Management Service **detects, prevents, receives, investigates and
 
 [D1:S6](FSA-IMS-Discovery-1-Sprint-6) (19/08/19 - 30/08/19)
 
-### Alpha
+### Prototyping
 
-A1:S1 
+P1:S1 
 
 ## HR & Finance
 
