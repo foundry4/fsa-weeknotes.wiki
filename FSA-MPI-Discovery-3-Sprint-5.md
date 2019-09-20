@@ -24,4 +24,4 @@ Some key actions include:
 
 The full retrospective will take place **1pm-2pm** on **Wed 25 Sep**, in **Room M208** at Foss House, York.  If you've been involved so far and are able to join us, you're most welcome. 
 
-Acknowledging that not everyone may be able to, we'd still welcome all feedback and reflections so that we can improve how these discovery projects work for the benefit of all. Please do send them via this short survey. 
+Acknowledging that not everyone may be able to, we'd still welcome all feedback and reflections so that we can improve how these discovery projects work for the benefit of all. Please do send them through via [this short survey](). 
