@@ -1,6 +1,6 @@
 # P1:S1 (16/09/19 - 20/09/19)
 
-**Tl;dr**: 41 users met | Needs documented | Recommendations to prototype: buy vs. congifure options for a new core system, and key data flows in, during and out of the service | Plans underway to move into Alpha | Show & tell: [Slides](/iru-discovery-final_presentation-29th_august.pdf) & [Video](https://vimeo.com/356911443)
+**Tl;dr**: Onboarding prototyping team | Demos of Clue and MS Dynamics | Agreeing case scenarios | Extracting real life case data | Reviewing the backlog 
 
 ## This week 
 So, after a successful Discovery, the Prototyping formally kicked off this week. 
@@ -27,7 +27,7 @@ Crucially. we have also agreed the following scenarios with the sub-working grou
 1. Food alert - allergy, PRIN
 2. RASFF
  
-Finally, a massive kudos to Rebecca (Product Owner), Jannika and Beth (Subject Matter Experts) for will be continuing with their Discovery roles into the prototyping as additional core delivery team members (Matt Cooper will be re-joining the team next week as Technical SME too after he is back from a week fishing). We've already been pretty demanding of their time, so thank you!
+Finally, a massive kudos to Rebecca (Product Owner), Jannika and Beth (Subject Matter Experts) for will be continuing with their Discovery roles into the prototyping as additional core delivery team members (Matt will be re-joining the team next week as Technical SME too after he is back from a week fishing). We've already been pretty demanding of their time, so thank you!
 
 ## Next week 
 Priority for early next week will be to sign off the revised (more detailed) backlog with Rebecca and the team.
@@ -35,3 +35,5 @@ Priority for early next week will be to sign off the revised (more detailed) bac
 We'll then start sketching out design ideas for the developers to start building first iterations of a series of features on both Clue and Dynamics that can be tested against the scenarios outlined above. This will involve a great deal of work and team will be working rapidly to get these early ideas in place. 
 
 Once we have these early prototypes in place, we'll start testing with real users to see what you like about them and how we can improve them. Thank you to everyone who has volunteered to get involved in the testing as part of the prototyping. We'll be in touch in the next week to tell you more about what this will involve. 
+
+We'll be restarting our Show and Tells as of next week - every Tuesday next week at 1400 - everyone welcome!
