@@ -34,7 +34,4 @@ Priority for early next week will be to sign off the revised (more detailed) bac
  
 We'll then start sketching out design ideas for the developers to start building first iterations of a series of features on both Clue and Dynamics that can be tested against the scenarios outlined above. This will involve a great deal of work and team will be working rapidly to get these early ideas in place. 
 
-Once we have these early prototypes in place, we'll start testing with real users to see what you like about them and how we can improve them. 
-
-## One last thing
-Thank you to everyone who has volunteered to get involved in the testing as part of the prototyping. We'll be in touch in the next week to tell you more about what this will involve. 
+Once we have these early prototypes in place, we'll start testing with real users to see what you like about them and how we can improve them. Thank you to everyone who has volunteered to get involved in the testing as part of the prototyping. We'll be in touch in the next week to tell you more about what this will involve. 
