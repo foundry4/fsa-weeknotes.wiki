@@ -59,4 +59,5 @@ The Food Business Registration Service signposts people to Council services wher
 ### Discovery
 
 [D4:S1](FSA-RAFB-Discovery-4-Sprint-1) (09/09/19-13/09/19)
+
 [D4:S2](FSA-RAFB-Discovery-4-Sprint-2) (16/09/19-20/09/19)
