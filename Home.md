@@ -24,7 +24,7 @@ The Incidents Management Service **detects, prevents, receives, investigates and
 
 ### Prototyping
 
-[P1:S1] (FSA-IMS-Prototyping-1-Sprint-1) (16/09/19 - 20/09/19)
+[P1:S1](FSA-IMS-Prototyping-1-Sprint-1) (16/09/19 - 20/09/19)
 
 ## HR & Finance
 
