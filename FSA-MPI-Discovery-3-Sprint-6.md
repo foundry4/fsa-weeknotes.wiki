@@ -2,11 +2,11 @@ Show & Tell: [Slides](https://docs.google.com/presentation/d/1uAYufP7AIONNnOjDmS
 
 # This week (20-27 Sep)
 
-We've mostly been wrapping up loose ends and polishing the discovery outputs this week, as we draw a line under the discovery phase. 
+We've mostly been wrapping up loose ends and polishing the research outputs this week, as we draw a line under the discovery phase. 
 
-The service blueprint has been updated following the all-hands review from last week, and supporting research has been elaborated, particularly around constraints and metrics. 
+The service blueprint has been updated following the all-hands review from last week, and supporting research has been elaborated, particularly around constraints and metrics. We're really grateful for the feedback we received to make it so comprehensive and accurate, and for the response it's had from users as a living reference document.
 
-The technology recommendations playback and review went really well. There's a good appetite for the approach we've suggested of using timesheeting as an entry point to longer range digital transformation. As these things can affect multiple projects and services, a cross-discovery working group is planned to help ensure good alignment and awareness across the broader programme. 
+The technology recommendations playback and review went really well. There's a good appetite for the approach we've suggested of using timesheeting as an entry point to longer range digital transformation. As these kinds of change can impact (and be impacted by) multiple projects and services across the agency, a regular working group is planned to convene to ensure good alignment and awareness across the broader discovery programme. 
 
 The wiki has been further updated with a reference section to help make it easier for anyone picking up a future prototyping or alpha to get quickly up to speed and navigate the research findings and source materials.  That should help with keeping the pace and momentum we've managed to build during discovery.
 
