@@ -3,7 +3,7 @@
 **Tl;dr**: Onboarding prototyping team | Demos of Clue and MS Dynamics | Agreeing case scenarios | Extracting real life case data | Reviewing the backlog 
 
 ## This week 
-Top priority for this week is preparing the backlog - this is essentially a comprehensive list of things the team will be designing, building and testing against throughout the prototyping phase. These 'things' are essentially pieces of functionality that the new incidents management platform must be able to do to meet the user needs (as established in the Discovery phase). 
+Top priority this week has been preparing our backlog - this is essentially a comprehensive list of things the team will be designing, building and testing against throughout the prototyping phase. These 'things' are mainly pieces of functionality that the new incidents management platform must be able to do to meet the user needs (as established in the Discovery phase). 
 
 Preparing the backlog is time consuming - it's the core 'currency' that underpins and informs all of the team's work, so it's essential to give it the necessary effort and focus required. During this preparatory stage, the whole team discusses each line item (30+ in total) and asks things like:
 - do we all have the same understanding of how each user need could potentially be translated to into a piece of functionality within the new tool?
