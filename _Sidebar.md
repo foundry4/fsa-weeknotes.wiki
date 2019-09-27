@@ -27,3 +27,4 @@
 
 - [D4:S1](FSA-RAFB-Discovery-4-Sprint-1)
 - [D4:S2](FSA-RAFB-Discovery-4-Sprint-2)
+- [D4:S3](FSA-RAFB-Discovery-4-Sprint-3)
