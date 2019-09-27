@@ -22,4 +22,4 @@ Subject to getting the green light, we'd be looking at transitioning to early pr
 * Defining prototyping hypotheses
 * Reviewing and visualising data flow 
 
-This would build on the discovery findings and lay the groundwork for exploring ways to show how timesheeting entry and review could look and behave, against the existing constraints of the underlying data model, ongoing reporting needs and prevailing technology stack.
+This would build on the discovery findings, laying the groundwork for exploring ways to show how timesheeting entry and review could look and behave, against the existing constraints of the underlying data model, ongoing reporting needs and prevailing technology stack.
