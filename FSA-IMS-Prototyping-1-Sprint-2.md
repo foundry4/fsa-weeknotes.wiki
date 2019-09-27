@@ -19,6 +19,7 @@ Other things we have been doing this week include:
 - Identifying external service providers and potential end users to get involved with the testing work
 
 ## Next week 
-We will be focusing on building some of the functionality related to providing 'a single source of truth for information about incidents and outbreaks'. This was judged to be the top priority in amongst the nine key user needs identified during the Discovery. We are expecting to test this with users (starting with members of the IRU) on/around Monday 30th Sept. We'll be in touch early next week to book a number of volunteers in for this. If you are not involved in this round of testing, we will be reaching out to other for the next round to make sure everyone who has volunteered gets an opportunity to be involved. 
+We will be focusing on building some of the functionality related to providing 'a single source of truth for information about incidents and outbreaks'. This was judged to be the top priority in amongst the nine key user needs identified during the Discovery. We are expecting to test this with users (starting with members of the IRU) on/around Monday 30th Sept. 
+We'll be in touch early next week to book a number of volunteers in for this. If you are not involved in this round of testing, we will be reaching out to other for the next round to make sure everyone who has volunteered gets an opportunity to be involved. 
 
 See you at the Show and Tell next Tuesday at 1400. 
