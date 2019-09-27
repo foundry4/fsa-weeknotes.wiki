@@ -11,7 +11,11 @@ Preparing the backlog is time consuming - it's the core 'currency' that underpin
 - what are the conditions that the function must satisfy to be accepted by a user, customer or other stakeholders?
 Once we have agreed all this, we then prioritise all the items on the list to ensure we are working on the most important bits of functionality first. We then work through the list as we progress through the prototyping phase. 
 
-
+Other things we have been doing this week include:
+- Sue has been sketching out a proposed 'to be' blueprint for the service. We'll share this with you once she has a baseline for comment. 
+- Capturing the business rules to understand the user permissions for the prototyping 
+- Getting the real life data for our four chosen scenarios - Meat, Micro, Allergens and an Outbreak. This has been fiddly at times - special continued thank you our IRU colleagues for helping provide this.
+- Setting up Dynamics and Clue in readiness for inputing data in readiness for some actual testing
  
 
 ## Next week 
