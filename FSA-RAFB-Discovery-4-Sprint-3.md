@@ -15,4 +15,4 @@ As well as continuing to shape our options exploration based on the feedback we 
 - We’ll be talking to FSS to confirm Scottish LAs’ use of the GOV.UK PDF route and any plans they have in the pipeline
 - Civica will be confirming the details of the current RAFB technology and any scope for future changes
 
-We’ll then be completing the Discovery wiki, including everything we’ve learnt about the ‘as is’ service and technology. We’ll have a closed final Show & Tell at 12 noon on Wednesday 2nd, where will share the options & recommendations with the core stakeholder team. Please do join us remotely on https://whereby.com/fsa-rafb.
+We’ll then be completing the Discovery wiki, including everything we’ve learnt about the ‘as is’ service and technology. We’ll have a closed **final Show & Tell at 12 noon on Wednesday 2nd**, where will share the options & recommendations with the core stakeholder team. Please do join us remotely on https://whereby.com/fsa-rafb.
