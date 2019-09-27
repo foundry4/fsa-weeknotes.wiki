@@ -8,7 +8,7 @@ The service blueprint has been updated following the all-hands review from last 
 
 The technology recommendations playback and review went really well. There's a good appetite for the approach we've suggested of using timesheeting as an entry point to longer range digital transformation. As these kinds of change can impact (and be impacted by) multiple projects and services across the agency, a regular working group is planned to convene to ensure good alignment and awareness across the broader discovery programme. 
 
-The wiki has been further updated with a reference section to help make it easier for anyone picking up a future prototyping or alpha to get quickly up to speed and navigate the research findings and source materials.  That should help with keeping the pace and momentum we've managed to build during discovery.
+The wiki has been further updated with a reference section to help make it easier for anyone picking up a future prototyping to get quickly up to speed and navigate the research findings and source materials.  That should help with keeping the pace and momentum we've managed to build during discovery.
 
 This week we also got to run the full discovery retrospective, covering the entire project process. There are some practical actions to take at project level (and we've already started applying some of those, such as to how Show & Tells run), as well as portfolio-wide considerations. The details are on the [project wiki](https://fsa-timesheeting.herokuapp.com/retrospectives), along with previous weekly retro summaries.  
 
