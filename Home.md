@@ -38,6 +38,8 @@ The HR & Finance Service provide human resource and financial management service
 
 [D2:S4](FSA-HR-Finance-2-Sprint-4) (16/09/19 - 20/09/19)
 
+[D2:S5](FSA-HR-Finance-2-Sprint-4) (23/09/19 - 30/09/19)
+
 ## Meat Plant Inspections
 
 The timesheeting service helps the FSA capture time and activity related to inspection duties carried out at the meat plants, which is used to ensure they are accurately charged and paid for.
