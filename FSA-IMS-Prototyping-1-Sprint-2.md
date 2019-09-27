@@ -1,6 +1,6 @@
 # P1:S2 (23/09/19 - 27/09/19)
 
-**Tl;dr**: Onboarding prototyping team | Demos of Clue and MS Dynamics | Agreeing case scenarios | Extracting real life case data | Reviewing the backlog 
+**Tl;dr**: Detailed review of backlog | Getting real life case data | Capturing business rules | Lining up more users for testing | Preparing to start first round of building and testing
 
 ## This week 
 Top priority this week has been preparing our backlog - this is essentially a comprehensive list of things the team will be designing, building and testing against throughout the prototyping phase. These 'things' are mainly pieces of functionality that the new incidents management platform must be able to do to meet the user needs (as established in the Discovery phase). 
@@ -12,17 +12,13 @@ Preparing the backlog is time consuming - it's the core 'currency' that underpin
 Once we have agreed all this, we then prioritise all the items on the list to ensure we are working on the most important bits of functionality first. We then work through the list as we progress through the prototyping phase. 
 
 Other things we have been doing this week include:
-- Sue has been sketching out a proposed 'to be' blueprint for the service. We'll share this with you once she has a baseline for comment. 
+- Sketching out a proposed 'to be' blueprint for the service. We'll share this with you once she has a baseline for comment. 
 - Capturing the business rules to understand the user permissions for the prototyping 
 - Getting the real life data for our four chosen scenarios - Meat, Micro, Allergens and an Outbreak. This has been fiddly at times - special continued thank you our IRU colleagues for helping provide this.
 - Setting up Dynamics and Clue in readiness for inputing data in readiness for some actual testing
- 
+- Identifying external service providers and potential end users to get involved with the testing work
 
 ## Next week 
-Priority for early next week will be to sign off the revised (more detailed) backlog with Rebecca and the team.
- 
-We'll then start sketching out design ideas for the developers to start building first iterations of a series of features on both Clue and Dynamics that can be tested against the scenarios outlined above. This will involve a great deal of work and team will be working rapidly to get these early ideas in place. 
+We will be focusing on building some of the functionality related to providing 'a single source of truth for information about incidents and outbreaks'. This was judged to be the top priority in amongst the nine key user needs identified during the Discovery. We are expecting to test this with users (starting with members of the IRU) on/around Monday 30th Sept. We'll be in touch early next week to book a number of volunteers in for this. If you are not involved in this round of testing, we will be reaching out to other for the next round to make sure everyone who has volunteered gets an opportunity to be involved. 
 
-Once we have these early prototypes in place, we'll start testing with real users to see what you like about them and how we can improve them. Thank you to everyone who has volunteered to get involved in the testing as part of the prototyping. We'll be in touch in the next week to tell you more about what this will involve. 
-
-We'll be restarting our Show and Tells as of next week - every Tuesday next week at 1400 - everyone welcome!
+See you at the Show and Tell next Tuesday at 1400. 
