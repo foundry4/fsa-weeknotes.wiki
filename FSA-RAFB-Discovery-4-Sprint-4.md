@@ -1,4 +1,4 @@
-**Tl;dr**: Recommendations for prototyping UX & content for the food business registration flow have been presented to digital and business teams | Wiki & Google Drive written up | Discovery complete!
+**Tl;dr**: Recommendations for prototyping UX & content for the food business registration flow have been presented to digital and business teams | Some continued conversations with LAs and GDS required | Wiki & Google Drive written up
 
 # This week
 Our fourth week of discovery has concentrated on sharing our findings and resulting recommendations with the digital and business teams at the FSA. 
