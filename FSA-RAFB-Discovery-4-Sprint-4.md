@@ -5,7 +5,7 @@ Our fourth week of discovery has concentrated on sharing our findings and result
 
 One particular finding from GDS about plans for Licensing has changed the thinking around what work needs to be done by the FSA. GOV.UK provides information pages and postcode routing to direct food business operators to the relevant Local Authority in order to complete their food business registration. This will continue to be the case – no matter the changes to Licensing or, indeed, other services on GOV.UK – as it is one of the responsibilities sitting with GOV.UK under the EU Services Directive.
 
-As a result, our final recommendations for the FSA focus on prototyping content and UX design to create a joined-up, straightforward journey for a user beginning their experience on GOV.UK and completing the transaction on RAFB, and – where possible – to increase digital uptake of the RAFB application. We advise against rebuilding either the routing functionality or the PDF route provided by GOV.UK, given that there is no clear user need. Additionally, the PDF route is inaccessible for many users and would require a new build and ongoing support. 
+As a result, our final recommendations for the FSA focus on prototyping content and UX design to create a joined-up, straightforward journey for a user beginning their experience on GOV.UK and completing the transaction on RAFB and, where possible, to increase digital uptake of the RAFB application. We advise against rebuilding either the routing functionality or the PDF route provided by GOV.UK, given that there is no clear user need. Additionally, the PDF route is inaccessible for many users and would require a new build and ongoing support. 
 
 In between these sessions, we’ve spoken to:
 
