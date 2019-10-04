@@ -1,4 +1,4 @@
-Show & Tell: [Slides]() & [Video](https://vimeo.com/364316940)
+Show & Tell: [Slides](https://drive.google.com/open?id=1uhE0KDSZiislN1QjzbO6RU-4u9kTle7x8-QqRytLb5o) & [Video](https://vimeo.com/364316940)
 
 # This week (30 Sep-4 Oct)
 
