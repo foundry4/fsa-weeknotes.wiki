@@ -8,7 +8,7 @@ We worked from Mark’s in-progress specification to write a long list of questi
 - If there is a need for additional food safety data, and the FSA can’t access it via Local Authorities’ Management Information Systems (MIS), what other ways might be available?
 
 Working from the detailed questions sitting under these, we’ve worked out what sessions we need to have with subject matter experts and what reading we need to start with. These sessions will be scheduled over the next week or so. We’ve also:
-- Put together a list of Local Authority contacts who might be willing to participate in user research and identified which criteria we want to meet (variety of region, MIS, performance and LA type)
+- Put together a list of Local Authority contacts who might be willing to participate in user research and identified which criteria we want to meet (variety of regions, MIS provider, performance and LA type)
 - Reviewed previous work completed for Unified View and other data sharing investigations by the FSA and Epimorphics
 - Drafted user research consent forms and email templates, and started on the discussion guides
 
