@@ -36,5 +36,5 @@ Iterating and extending the prototype scenarios is the key line for week 3, in p
 * timesheet landing page / user dashboard
 * plant timesheet reconciliation
 
-Alongside the designs there's additional analysis work to do elaborating related user stories, acceptance criteria and business that could also support post-prototype development. Previous conversations to follow up next week include Field Ops reporting and infrastructure guidelines, as well as iterating and getting feedback on the technology direction and related security thinking. 
+Alongside the designs there's additional analysis work to do elaborating related user stories, acceptance criteria and business rules that could also support post-prototype development. Previous conversations to follow up include Field Ops reporting and infrastructure guidelines, as well as iterating and getting feedback on the technology direction and related security thinking. 
 
