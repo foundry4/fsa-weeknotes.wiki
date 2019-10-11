@@ -31,3 +31,7 @@
 - [D4:S2](FSA-RAFB-Discovery-4-Sprint-2)
 - [D4:S3](FSA-RAFB-Discovery-4-Sprint-3)
 - [D4:S4](FSA-RAFB-Discovery-4-Sprint-4)
+
+**Local Authority Food Safety Data**
+
+- [D5:S1](FSA-LADATA-Discovery-5-Sprint-1)
