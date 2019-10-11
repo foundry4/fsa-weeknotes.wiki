@@ -1,5 +1,5 @@
 # This week
-The team – Layo, Lucy & Paul – kicked off our pre-Discovery work with Osman Tariq (Digital) and Mark Davis (Regulatory Compliance Division) on Tuesday in Clive House. 
+The Notbinary delivery team – Layo, Lucy & Paul – kicked off our pre-Discovery work with Osman Tariq (Digital) and Mark Davis (Regulatory Compliance Division) on Tuesday in Clive House. 
 
 We worked from Mark’s in-progress specification to write a long list of questions we want to answer within this discovery. These can be summarised in:
 - What is the FSA need for further food safety data, and what would the benefits be? 
