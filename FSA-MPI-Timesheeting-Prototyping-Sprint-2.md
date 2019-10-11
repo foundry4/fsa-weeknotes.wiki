@@ -23,7 +23,7 @@ We've been building up a different picture alongside the design sketches - aroun
 This phase is far from over (we're at the midway point now), but having reached what genuinely feels like a turning point this week, it's interesting to reflect on how far we have come in a relatively short space of time, and what structures have helped create the beneficial conditions for our progress: 
 * We work as a distributed team by default, but co-locate 3 days a week on the client site. Sharing [meatspace](https://www.urbandictionary.com/define.php?term=meatspace) reduces delivery frictions, supports responsive collaboration and helps builds team culture, but we can easily slip into good remote working flow.
 * Our sprints are only 1 week, with consistent standups, retrospectives and planning ceremonies. The turnaround cycle is normalised - a good habit without being stale. The cadence is energetic and productive. It's intense, but we're finding a routine that works to make it so while keeping negative pressure at bay.
-* The client is immersed in and have embraced our process. We're on the same rhythm week-to-week, and that helps make things hum. 
+* The client is immersed in and has embraced our process. We're on the same rhythm week-to-week, and that helps make things hum. 
 * We work transparently, and have open communication channels with our stakeholders. We solicit regular and direct feedback (and especially challenge), including through weekly show and tells. It keeps us on track, and helps surface related contexts that we should be aware, and that helps us do better and focused work. 
 
 Kudos to the teams at the FSA for helping us build and sustain that operating model with them. 
