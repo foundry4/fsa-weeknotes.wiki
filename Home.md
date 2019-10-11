@@ -75,3 +75,11 @@ The Food Business Registration Service signposts people to Council services wher
 [D4:S3](FSA-RAFB-Discovery-4-Sprint-3) (23/09/19-27/09/19)
 
 [D4:S4](FSA-RAFB-Discovery-4-Sprint-4) (30/09/19-04/10/19)
+
+## Local Authority Food Safety Data
+
+Local Authorities ensure that food businesses are compliant through various measures such as support visits, inspections and written warnings. 
+
+### Discovery
+
+[D4:S1](FSA-LADATA-Discovery-5-Sprint-1) (07/10/19-11/10/19)
