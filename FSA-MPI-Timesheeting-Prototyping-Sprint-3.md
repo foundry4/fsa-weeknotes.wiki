@@ -10,7 +10,7 @@ The visuals take the ideas we're exploring out of our heads and allow us to have
 
 Delving deeper into assets like the Single Information Repository this week, we're defining clearer pathways for aligning the front-end and platform architecture in a modern way that should meet the security and platform constraints identified last week. Disaggregating applications and improving data management and communication across applications builds the foundations for the longer-term opportunities, while also unlocking the door for downstream enhancements and integrations with systems such as Statements of Resource and rotas, neither of which are currently well positioned to drive Timesheeting.  
 
-Joining the designs and architecture pieces together is the supporting analysis. This week has been focussed on elaborating the user stories that articulate what is expected of the system, and from this we're developing a scorecard to help compare the current application with the prototype ideas - ensuring that no existing functionality (or business outcomes) are lost. This can help focus the next-stage of design, as well as help inform any future extended prototyping work. 
+Joining the design and architecture pieces together is the supporting analysis. This week has been focused on elaborating the user stories that articulate what behaviour and functionality is expected of the system. From this we've started to develop a scorecard to help compare the current application with the prototype ideas - ensuring that existing functionality and business outcomes aren't lost. The scorecard can also be used to help identify the next-stage of design focus, as well as help inform any future extended prototyping work. 
 
 # Next week (21-25 Oct)
 
