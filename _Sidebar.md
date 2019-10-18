@@ -24,9 +24,9 @@
 - [D3:S4](FSA-MPI-Discovery-3-Sprint-4)
 - [D3:S5](FSA-MPI-Discovery-3-Sprint-5) 
 - [D3:S6](FSA-MPI-Discovery-3-Sprint-6) 
-- [P:S1](FSA-MPI-Timesheeting-Prototyping-Sprint-1)
-- [P:S2](FSA-MPI-Timesheeting-Prototyping-Sprint-2)
-- [P:S3](FSA-MPI-Timesheeting-Prototyping-Sprint-3)
+- [D3:S7](FSA-MPI-Timesheeting-Prototyping-Sprint-1)
+- [D3:S8](FSA-MPI-Timesheeting-Prototyping-Sprint-2)
+- [D3:S9](FSA-MPI-Timesheeting-Prototyping-Sprint-3)
 
 **Food Business Registration**
 
