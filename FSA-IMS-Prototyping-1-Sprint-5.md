@@ -26,6 +26,6 @@ Early doors we will be analysing the findings from the second round of testing a
 
 As always, before we can build/configure the features for testing, we need to understand all the related business rules and business requirements. Getting these right is crucial as it underpins the integrity of any service design, specific to the IRU.  
 
-We have started putting all our thoughts and findings on the wiki (under 'Prototyping' section). 
+We have started putting all our thoughts and findings on the [wiki](https://fsa-incidents.herokuapp.com/) (under 'Prototyping' section). 
 
 See you at the Show and Tell every Tuesday at 1400.
