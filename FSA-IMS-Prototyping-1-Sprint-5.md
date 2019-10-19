@@ -1,4 +1,4 @@
-# P1:S5 (14/10/19 - 11/10/19)
+# P1:S5 (12/10/19 - 18/10/19)
 
 **Tl;dr**: Completing first round of testing and analysing the results | Preparing for and conducting the second round | Capturing business rules | Iterating the target solution | Presenting to the Sub Working Group
 
