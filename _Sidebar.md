@@ -39,3 +39,4 @@
 **Local Authority Food Safety Data**
 
 - [D5:S1](FSA-LADATA-Discovery-5-Sprint-1)
+- [D5:S2](FSA-LADATA-Discovery-5-Sprint-2)
