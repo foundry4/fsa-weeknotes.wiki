@@ -40,3 +40,4 @@
 
 - [D5:S1](FSA-LADATA-Discovery-5-Sprint-1)
 - [D5:S2](FSA-LADATA-Discovery-5-Sprint-2)
+- [D5:S3](FSA-LADATA-Discovery-5-Sprint-3)
