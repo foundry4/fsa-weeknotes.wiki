@@ -28,6 +28,14 @@ The Incidents Management Service **detects, prevents, receives, investigates and
 
 [P1:S2](FSA-IMS-Prototyping-1-Sprint-2) (23/09/19 - 27/09/19)
 
+[P1:S3](FSA-IMS-Prototyping-1-Sprint-3) (30/09/19 - 04/10/19)
+
+[P1:S4](FSA-IMS-Prototyping-1-Sprint-4) (05/10/19 - 11/10/19)
+
+[P1:S5](FSA-IMS-Prototyping-1-Sprint-5) (12/10/19 - 18/10/19)
+
+[P1:S6](FSA-IMS-Prototyping-1-Sprint-6) (21/10/19 - 25/10/19)
+
 ## HR & Finance
 
 The HR & Finance Service provide human resource and financial management services for the Food Standards Agency.
