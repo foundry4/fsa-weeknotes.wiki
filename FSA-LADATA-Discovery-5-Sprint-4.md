@@ -18,6 +18,6 @@ We finished up the week with a conversation with Alex at Epimorphics and a run-t
 
 We’ll start week 3 of the discovery ‘proper’ with a call with Ruth from the FSA’s legal team to validate our understanding of some of the nuances of the legal position. We’ll share that, and our initial user research findings, with the wider team on **Tuesday 11-12 at our second Show & Tell**. 
 
-On Tuesday, we’ll also reconvene with the Register a Food Business team to ensure that we’re covering their requirements. We’re hoping to add in a meeting with an MIS provider, Food Standards Scotland and members of FSA who work with data on a daily basis. 
+On Tuesday, we’ll also reconvene with the Register a Food Business team to ensure that we’re covering their requirements. We’re hoping to add in a meeting with another MIS provider and members of FSA who work with data on a daily basis. 
 
 Throughout the week, Layo will be continuing with user research, speaking to a further four Local Authorities across the UK. Tim, meanwhile, will be away for the next two weeks, and Lucy will be popping off to Berlin at the end of the week.
