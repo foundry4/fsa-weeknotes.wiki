@@ -94,10 +94,10 @@ Local Authorities ensure that food businesses are compliant through various meas
 
 ### Discovery
 
-[D4:S1](FSA-LADATA-Discovery-5-Sprint-1) (07/10/19-11/10/19)
+[D5:S1](FSA-LADATA-Discovery-5-Sprint-1) (07/10/19-11/10/19)
 
-[D4:S2](FSA-LADATA-Discovery-5-Sprint-2) (14/10/19-18/10/19)
+[D5:S2](FSA-LADATA-Discovery-5-Sprint-2) (14/10/19-18/10/19)
 
-[D4:S3](FSA-LADATA-Discovery-5-Sprint-3) (21/10/19-25/10/19)
+[D5:S3](FSA-LADATA-Discovery-5-Sprint-3) (21/10/19-25/10/19)
 
-[D4:S4](FSA-LADATA-Discovery-5-Sprint-4) (28/10/19-01/11/19)
+[D5:S4](FSA-LADATA-Discovery-5-Sprint-4) (28/10/19-01/11/19)
