@@ -20,6 +20,7 @@
 
 **Meat Plant Inspections**
 
+*Timesheeting*
 - [D3:S1](FSA-MPI-Discovery-3-Sprint-1)
 - [D3:S2](FSA-MPI-Discovery-3-Sprint-2)
 - [D3:S3](FSA-MPI-Discovery-3-Sprint-3)
@@ -30,6 +31,9 @@
 - [D3:S8](FSA-MPI-Timesheeting-Prototyping-Sprint-2)
 - [D3:S9](FSA-MPI-Timesheeting-Prototyping-Sprint-3)
 - [Service Assessment](FSA-MPI-Timesheeting-%7C-Service-Assessment)
+
+*Resourcing*
+- [D6:S1](FSA-MPI-Discovery-6-Sprint-1)
 
 **Food Business Registration**
 
