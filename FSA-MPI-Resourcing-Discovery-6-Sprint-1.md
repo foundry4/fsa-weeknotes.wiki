@@ -1,4 +1,4 @@
-**Show & Tell:** [Slides](https://docs.google.com/presentation/d/1Txk6UuAHL6s_6ksX22L7kgolvvo0mMT752-FxLCvoJA/edit#slide=id.g63e9a312cb_0_0) & [Video](https://vimeo.com/361345160). 
+**Show & Tell:** [Slides](https://docs.google.com/presentation/d/1vqOPj6VvJPT3jbkbNJtquYxVcnXtCu-Phz90CWW-c3c/) & [Video](https://vimeo.com/371912693). 
 
 ***
 
