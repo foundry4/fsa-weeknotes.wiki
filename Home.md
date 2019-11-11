@@ -52,9 +52,9 @@ The HR & Finance Service provide human resource and financial management service
 
 ## Meat Plant Inspections
 
-The timesheeting service helps the FSA capture time and activity related to inspection duties carried out at the meat plants, which is used to ensure they are accurately charged and paid for.
+### Timesheeting Discovery
 
-### Discovery
+The timesheeting service helps the FSA capture time and activity related to inspection duties carried out at the meat plants, which is used to ensure they are accurately charged and paid for.
 
 [D3:S1](FSA-MPI-Discovery-3-Sprint-1) (19/08/19 - 23/08/19)
 
@@ -73,6 +73,16 @@ The timesheeting service helps the FSA capture time and activity related to insp
 [D3:S8](FSA-MPI-Timesheeting-Prototyping-Sprint-2) (07/10/19-11/10/19)
 
 [D3:S9](FSA-MPI-Timesheeting-Prototyping-Sprint-3) (14/10/19-18/10/19)
+
+[D3:S10](FSA-MPI-Timesheeting-Prototyping-Sprint-3) (21/10/19-25/10/19)
+
+[Service Assessment](FSA-MPI-Timesheeting-%7C-Service-Assessment) 
+
+### Resourcing (SOR & Rota) Discovery 
+
+[D6:S1](FSA-MPI-Resourcing-Sprint-1) (04/11/19-09/10/19)
+
+
 
 ## Food Business Registration
 
