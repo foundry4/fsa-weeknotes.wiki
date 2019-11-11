@@ -33,7 +33,7 @@
 - [D3:S10](FSA-MPI-Timesheeting-Prototyping-Sprint-4)
 - [Service Assessment](FSA-MPI-Timesheeting-%7C-Service-Assessment)
 
-*Resourcing I(SOR & Rota)*
+*Resourcing (SOR & Rota)*
 - [D6:S1](FSA-MPI-Discovery-6-Sprint-1)
 
 **Food Business Registration**
