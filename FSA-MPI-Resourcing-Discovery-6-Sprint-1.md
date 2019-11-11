@@ -12,7 +12,7 @@ We've had an intensive week of planning, coordination and background research to
   * ensure we have space to work over the coming weeks (including a room for Show and Tell invitees), and to 
   * lock in key end of project milestones, such as final show and tell and service assessment.
 * **Coordination** 
-  * making sure that user research, service analysis and interaction design leads are well aligned, so that we can make the best use of the limited time we have with users and stakeholders
+  * making sure that user research, service analysis and interaction design leads are well aligned, so that we can make the best use of the limited time we have with users and stakeholders before Christmas peak hits hard
   * establishing a coherent suite of research questions that help understand the user and business needs 
 * **Background research** 
   * diving into key guidance documents (particularly for Statements of Resource and contracts) that will inform our lines of enquiry 
