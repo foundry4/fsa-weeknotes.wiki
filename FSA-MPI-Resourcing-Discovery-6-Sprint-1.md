@@ -21,7 +21,7 @@ We've had an intensive week of planning, coordination and background research to
 
 On that score, the delivery team has expanded slightly - and we welcome Lowri Davies as our new User Researcher. The [Notbinary Discovery approach](https://docs.google.com/presentation/d/1vqOPj6VvJPT3jbkbNJtquYxVcnXtCu-Phz90CWW-c3c/edit#slide=id.g6ae930ce00_0_174) puts user research up front (along with service analysis) and she's been doing a great job getting up to speed - the rest of the team has 1-2 months headstart.  
 
-The [Timesheeting prototyping handover](FSA-MPI-Timesheeting-Prototyping-Sprint-4) we did for FSA Digital played a part in setting up the context here. A rota planning walkthrough and initial conversation with the SLA team have also helped with grounding the team around the focus of this discovery. 
+The [Timesheeting prototyping handover](FSA-MPI-Timesheeting-Prototyping-Sprint-4) we did for FSA Digital played a part in setting up the context here. Scoping sessions with the Product Owner and sponsor, as well as a rota planning walkthrough and initial conversation with the SLA team have also helped with grounding the team around the focus of this discovery. 
 
 Over the next six weeks - through a combination of research and prototyping - we seek to:
 * understand how SOR and rota fit into inspection management workflow
