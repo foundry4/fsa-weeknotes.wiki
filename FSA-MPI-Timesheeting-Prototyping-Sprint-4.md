@@ -6,7 +6,7 @@
 
 Since the last weeknote, we've been wrapping up the Timesheeting Discovery, gathering final feedback before going through service assessment and handover. 
 
-The prototyping phase has mostly been focussed on iterating designs with primary users who directly enter and check inspection activity. However, we wanted to review the designs more widely with additional service users and owners. This included carrying out walkthroughs of the prototype journeys with Finance, Field Ops management and Reporting who have slightly difference needs. 
+The prototyping phase has mostly been focused on iterating designs with primary users who directly enter and check inspection activity. However, we wanted to review the designs more widely with additional service users and owners. This included carrying out walkthroughs of the prototype journeys with Finance, Field Ops management and Reporting who have slightly different needs. 
 
 Feedback was encouraging and helped confirm what we wanted to test through this stage of discovery: that we could simplify the user experience without losing data, and so could continue to meet the business outcomes required of Timesheeting. 
 
