@@ -1,6 +1,5 @@
-Show & Tell: [Slides](https://docs.google.com/presentation/d/1Txk6UuAHL6s_6ksX22L7kgolvvo0mMT752-FxLCvoJA/edit#slide=id.g63e9a312cb_0_0) & [Video](https://vimeo.com/361345160). 
-
-[Service Assessment](https://fsa-timesheeting.herokuapp.com/en/service-assessment).
+**Show & Tell:** [Slides](https://docs.google.com/presentation/d/1Txk6UuAHL6s_6ksX22L7kgolvvo0mMT752-FxLCvoJA/edit#slide=id.g63e9a312cb_0_0) & [Video](https://vimeo.com/361345160). 
+**Service Assessment:**  [Slides](https://docs.google.com/presentation/d/1qA_nX2ZsV9wkyhIsHU6tp_sjMoNMCI9Ali79ZPiXuTk/) & [Outcome](https://fsa-timesheeting.herokuapp.com/en/service-assessment).
 
 ***
 
@@ -17,9 +16,9 @@ It's also one of the reasons we invite wider participation in the Show and Tells
 
 The collaboration and shared commitment that has built across stakeholders around Timesheeting came through strongly in the full retrospective that followed the final show and tell. 
 
-It was also evident in the **service assessment**, an independent review of the work that's been done and the outputs produced during the project. It was an opportunity for the FSA to ask: "are we doing the right thing, in the right way, at the right time?" 
+This alignment and momentum was also evident in the **service assessment**, an independent review of the work that's been done and the outputs produced during the project. It was an opportunity for the FSA to ask: "are we doing the right thing, in the right way, at the right time?" 
 
-The enquiry probed outputs and methods along lines of user need, service design, business analyis, technology and the team's ways of working. It sought to assure that we have been focusing on the right things in Discovery that would enable allow the FSA to make decisions about whether and how to proceed. The outcome of the assessment was successful and you can read the [full review and recommendations here](https://fsa-timesheeting.herokuapp.com/en/service-assessment).
+The enquiry probed outputs and methods along the lines of user need, service design, business analysis, technology and the team's ways of working. It sought to assure that we have been focusing on the right things in Discovery that would enable allow the FSA to make decisions about whether and how to proceed. The outcome of the assessment was successful and you can read the [full review and recommendations here](https://fsa-timesheeting.herokuapp.com/en/service-assessment).
 
 ## What happens next
 
