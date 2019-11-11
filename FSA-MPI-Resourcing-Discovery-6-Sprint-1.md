@@ -37,6 +37,6 @@ Understanding the user experience and service context will be our main focus ove
 
 The insights we gather will also help us start understanding the service flow and constraints. As common pain points emerge, we'll begin identifying areas we may need to drill into or test further in coming weeks. 
 
-We'll continue to do desk research and build up the stakeholder map, ahead of lining up further interviews, particularly outside of Field Ops and beyond the FSA. 
+We'll continue to do desk research and build up the stakeholder map, ahead of lining up further interviews, particularly with stakeholders outside of Field Ops and beyond the FSA. 
 
 Alongside this, we'll explore design patterns around rota and resourcing systems, which will help inform our prototyping approach further downstream. In anticipation of that we're also sketching out some of the code and data interfaces that are likely needed to support integration of SOR, rotas and timesheets, so that we can hit the ground running for the second phase of discovery. 
