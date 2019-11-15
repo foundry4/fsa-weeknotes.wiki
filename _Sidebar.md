@@ -34,7 +34,8 @@
 - [Service Assessment](FSA-MPI-Timesheeting-%7C-Service-Assessment)
 
 *Resourcing (SOR & Rota)*
-- [D6:S1](FSA-MPI-Discovery-6-Sprint-1)
+- [D6:S1](FSA-MPI-Resourcing-Discovery-6-Sprint-1)
+- [D6:S2](FSA-MPI-Resourcing-Discovery-6-Sprint-2)
 
 **Food Business Registration**
 
