@@ -6,7 +6,7 @@
 
 We've been focused on interviews with Team Leaders and Area Managers to understand what the Field Ops experience of rotas and Statements of Resource are, in the context of delivering inspection services. A picture of the daily resourcing challenges is emerging, not only for them, but also the impacts on adjacent roles. 
 
-Anecdotally we've understood that there are probably as many ways to manage a rota as there are Team Leaders. Early findings suggest that one factor in this lack of consistency is large variances in cluster profiles, which leads to different daily realities from one Team Leader to the next. 
+Anecdotally we've understood that there are probably as many ways to manage a rota as there are Team Leaders. Early findings suggest that the resourcing issues are broadly the same. However, one factor in this lack of consistency is variances in cluster profiles, which leads to different daily realities from one Team Leader to the next. 
 
 That drives slightly different needs from essentially the same tool, which is then tailored to suit local conditions and ways of working. Individual local knowledge - eg, about staff, contractors, the businesses, local markets - also factor into how the resourcing tools might be used - and maintained - in order to support operational delivery. 
 
