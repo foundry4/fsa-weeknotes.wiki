@@ -1,0 +1,1 @@
+**Show & Tell** [Slides](https://docs.google.com/presentation/d/13vvfBcdFu7FrnfQRG5izFq_Sf_-myWXqveAcLmW0Pwg/edit?usp=sharing) & [Video]()
