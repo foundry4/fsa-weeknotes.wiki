@@ -33,7 +33,7 @@ There is further work to do to finish off mapping out the rota service and journ
 
 ## Next Week (25-29 Nov)
 
-This sprint is the big pivot to discovery through prototyping. There are some research loose ends to wrap up, and further analysis and documentation of findings to date to write up:
+This sprint is the pivot to _discovery through prototyping_. There are some research loose ends to follow up and to wrap up, and further analysis and documentation of findings to date to write up. To that end, we'll be working on:
 
 * Service and user journey mapping for rotas
 * Service delivery partner interviews
@@ -43,4 +43,4 @@ This sprint is the big pivot to discovery through prototyping. There are some re
 * Define prototyping scenarios and hypotheses
 * Preliminary prototype sketches (SOR entry and flow)
 
-Overall, this will help get things lined up to show what's possible with SOR and test how that plays out with users over the next 2-3 weeks. 
+Along with confirming the prototyping feedback itinerary, this will help get things lined up to show what's possible with SOR and to test how that plays out with users over the next 2-3 weeks. 
