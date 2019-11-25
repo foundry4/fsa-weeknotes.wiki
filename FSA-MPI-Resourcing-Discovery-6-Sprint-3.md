@@ -10,11 +10,11 @@ Since the previous Show & Tell, we have been validating our findings with a broa
 * *backoffice:* CBI, Finance and Contracts
 * *external:* Service Delivery Partner
 
-That's helped to consolidate our understanding of the scope and scale of the Inspections Resourcing challenge, and to think more clearly about what can realistically be done next as we switch gears from research to prototyping. 
+That's helped to consolidate our understanding of the scope and scale of the Inspections Resourcing challenge, and to think more clearly about what can realistically be done next as we [switch gears from research to prototyping](https://docs.google.com/presentation/d/13vvfBcdFu7FrnfQRG5izFq_Sf_-myWXqveAcLmW0Pwg/edit#slide=id.g6b75e5faba_0_627). 
 
 As part of that process of narrowing options, we've taken time out to bring together our learnings and perspectives from different workstreams in the Discovery. That's painted a clearer picture of the primary stakeholder relationships, draft persona shape for Inspection Team Leaders, and the initial service and user journey mapping for Statements of Resource. 
 
-With those outlined, it's been easier to identify key pain points and opportunities, and the [emergent themes]( https://docs.google.com/presentation/d/13vvfBcdFu7FrnfQRG5izFq_Sf_-myWXqveAcLmW0Pwg/edit#slide=id.g6b5bb178e0_0_308 ) that are currently hindering the service. As with timesheeting, SOR and rota management involve a lot of manual effort and workarounds, and reliance on off-system notes. 
+With those outlined, it's been easier to identify key pain points and opportunities, and the [emergent themes]( https://docs.google.com/presentation/d/13vvfBcdFu7FrnfQRG5izFq_Sf_-myWXqveAcLmW0Pwg/edit#slide=id.g6b5bb178e0_0_308 ) that are currently hindering the service. As with timesheeting, there is a lot of manual effort, workarounds and reliance on off-system notes that are involved in SOR and rota management. 
 
 Additionally, there is a lack of common or clear guidance on how to manage the resourcing service and related processes (including their triggers, inputs and outputs). That inconsistency has resulted in a disparate collection of tools and practice, which makes it difficult to treat as a service in its current form. 
 
