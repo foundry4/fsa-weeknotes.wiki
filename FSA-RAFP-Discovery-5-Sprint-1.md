@@ -11,4 +11,4 @@ Sally gave us a run-through of the system and Anna Nikiel answered some of our m
 
 # Next week
 
-Next week we'll share where we're up to so far with Sally as well as the LA relationship managers we've spoken to.
+Next week we'll share where we're up to so far with Sally as well as the LA relationship managers we've spoken to. We intend to prioritise some of the known problems with the service and start considering potential solutions. 
