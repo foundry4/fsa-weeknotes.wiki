@@ -80,13 +80,13 @@ The timesheeting service helps the FSA capture time and activity related to insp
 
 ### Resourcing (SOR & Rota) Discovery 
 
-[D6:S1](FSA-MPI-Resourcing-Sprint-1) (04/11/19-09/10/19)
+[D6:S1](FSA-MPI-Resourcing-Discovery-6-Sprint-1) (04/11/19-09/10/19)
 
-[D6:S2](FSA-MPI-Resourcing-Sprint-2) (11/11/19-14/10/19)
+[D6:S2](FSA-MPI-Resourcing-Discovery-6-Sprint-2) (11/11/19-14/10/19)
 
-[D6:S3](FSA-MPI-Resourcing-Sprint-3) (18/11/19-22/10/19)
+[D6:S3](FSA-MPI-Resourcing-Discovery-6-Sprint-3) (18/11/19-22/10/19)
 
-[D6:S4](FSA-MPI-Resourcing-Sprint-4) (25/11/19-29/10/19)
+[D6:S4](FSA-MPI-Resourcing-Discovery-6-Sprint-4) (25/11/19-29/10/19)
 
 
 ## Food Business Registration
