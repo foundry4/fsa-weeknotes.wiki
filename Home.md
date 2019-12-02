@@ -89,7 +89,6 @@ The timesheeting service helps the FSA capture time and activity related to insp
 [D6:S4](FSA-MPI-Resourcing-Sprint-4) (25/11/19-29/10/19)
 
 
-
 ## Food Business Registration
 
 The Food Business Registration Service signposts people to Council services where they can register a business if you want to carry out any ‘food operations’. It is currently run from [GOV.UK](https://www.gov.uk/food-business-registration). 
