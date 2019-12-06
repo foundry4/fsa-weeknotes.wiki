@@ -55,3 +55,8 @@
 - [D5:S5](FSA-LADATA-Discovery-5-Sprint-5)
 - [D5:S6](FSA-LADATA-Discovery-5-Sprint-6)
 - [D5:S7](FSA-LADATA-Discovery-5-Sprint-7)
+
+**Report a Food Problem**
+
+- [D6:S1](FSA-RAFP-Discovery-5-Sprint-1)
+- [D6:S2](FSA-RAFP-Discovery-5-Sprint-2)
