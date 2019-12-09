@@ -60,3 +60,7 @@
 
 - [D6:S1](FSA-RAFP-Discovery-5-Sprint-1)
 - [D6:S2](FSA-RAFP-Discovery-5-Sprint-2)
+
+**Allergens**
+
+- [D7:S1](FSA-A-Discovery-1-Sprint-1)
