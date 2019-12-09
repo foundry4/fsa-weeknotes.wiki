@@ -63,4 +63,4 @@
 
 **Allergens**
 
-- [D7:S1](FSA-A-Discovery-1-Sprint-1)
+- [D7:S1](FSA-Alg-Discovery-7-Sprint-1)
