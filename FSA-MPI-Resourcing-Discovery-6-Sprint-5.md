@@ -40,4 +40,4 @@ We'll also be carrying out a review ahead of the service assessment the followin
 * 9am-10am Final Show & Tell 
 * 10:30am-12pm Discovery Retrospective
 
-These will take place at Foss House in York, though you can dial in as normal to the Show & Tell. There'll be no Show & Tell in Week 6 (Fri 13 Dec).
+These will take place at Foss House in York, though you can dial in as normal to the Show & Tell. There'll be no Show & Tell in Sprint 6 (Fri 13 Dec).
