@@ -88,7 +88,7 @@ The timesheeting service helps the FSA capture time and activity related to insp
 
 [D6:S4](FSA-MPI-Resourcing-Discovery-6-Sprint-4) (25/11/19-29/11/19)
 
-[D6:S5](FSA-MPI-Resourcing-Discovery-6-Sprint-4) (02/12/19-06/12/19)
+[D6:S5](FSA-MPI-Resourcing-Discovery-6-Sprint-5) (02/12/19-06/12/19)
 
 
 ## Food Business Registration
