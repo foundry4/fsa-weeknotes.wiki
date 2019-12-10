@@ -15,6 +15,7 @@ The design-feedback cycle is also highlighting the ambiguity of some of the lang
 * the hours that FSA presence is needed?
 * the line production times?
 * or something else?  
+
 Each interpretation could alter what you might record and subsequently resource against, as well as what you are effectively comparing in the SOR Accuracy reports. 
 
 A key play to get consistency is through good guidance in the first instance - clear user/system documentation reinforced by relevant and specific contextual help. This is even more critical when changing an existing system that people have become used to working with in a certain way. 
