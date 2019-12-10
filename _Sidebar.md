@@ -38,7 +38,7 @@
 - [D6:S2](FSA-MPI-Resourcing-Discovery-6-Sprint-2)
 - [D6:S3](FSA-MPI-Resourcing-Discovery-6-Sprint-3)
 - [D6:S4](FSA-MPI-Resourcing-Discovery-6-Sprint-4)
-- [D6:S4](FSA-MPI-Resourcing-Discovery-6-Sprint-5)
+- [D6:S5](FSA-MPI-Resourcing-Discovery-6-Sprint-5)
 
 **Food Business Registration**
 
