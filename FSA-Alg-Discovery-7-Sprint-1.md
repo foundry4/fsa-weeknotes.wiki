@@ -1,3 +1,5 @@
+# D7:S1 (15/07/19 - 19/07/19)
+
 ## This week
 
 The team have had a great first week. The FSA team - Hannah, Ross and Elsa, have all been extremely helpful in ensuring the NotBinary crew can move quickly. By the end of the first week we have 18 stakeholder and user research interviews lined up – no mean feat in the run up to Xmas! I suspect there will be a few more to add to this over the coming days as well..
