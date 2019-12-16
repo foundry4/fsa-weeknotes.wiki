@@ -133,7 +133,7 @@ Local Authorities ensure that food businesses are compliant through various meas
 
 [D6:S2](FSA-RAFP-Discovery-5-Sprint-2) (02/12/19-06/12/19)
 
-[D6:S3](FSA-RAFP-Discovery-5-Sprint-2) (09/12/19-13/12/19)
+[D6:S3](FSA-RAFP-Discovery-5-Sprint-3) (09/12/19-13/12/19)
 
 ## Report an Allergic Reaction
 
