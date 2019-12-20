@@ -6,7 +6,7 @@
 
 We've moved on from working up the user flow from the previous week to fleshing out the designs for Statement of Resource.  
 
-Ideas have been following fast and feedback has been incisive from users. We finish the week on the fifth iteration, and there's been significant evolution and refinement of the what and how data is captured. For example: 
+Ideas have been flowing fast and feedback has been incisive from users. We finish the week on the fifth iteration, and there's been significant evolution and refinement of the what and how data is captured. For example: 
 * switching from a form to grid view for laying out shift patterns and activity hours improves visibility of relevant data and speeds up entry
 * capturing inspection points along with production hours opens up the prospect of making resourcing suggestions (if used with additional data, such as throughput and working patterns)
 
