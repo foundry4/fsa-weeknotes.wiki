@@ -4,11 +4,11 @@
 
 Most of the this week has been spent speaking to more users and stakeholders. Over the last five days we have spoken to:
 
-- consumers
-- consumer groups, including Allergy UK, Anaphylaxis Campaign and Allergy Action
-- retailers and food outlets, including Tescos and Byron
-- more local authorities from England, Wales and Northern Ireland
-- members of the FSA community with a strong interest in allergens
+- Consumers
+- Consumer groups, including Allergy UK, Anaphylaxis Campaign and Allergy Action
+- Retailers and food outlets, including Tescos and Byron
+- More local authorities from England, Wales and Northern Ireland
+- Members of the FSA community with a strong interest in allergens
 
 In addition, Rohela visited Barnsley where they have been conducting a pilot into reporting allergic reactions to food. 
 
