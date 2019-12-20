@@ -4,7 +4,7 @@
 
 ## This week (9-18 Dec)
 
-The start of sprint week 6 seems like a while ago now, as we have also gone through an intense period of wrap-ups, review and assessment since the [last weeknote](FSA-MPI-Resourcing-Discovery-Sprint-6-Sprint-5). 
+The start of sprint week 6 seems like a while ago now, as we have also gone through an intense period of wrap-ups, review and assessment since the [last weeknote](https://github.com/notbinary/fsa-weeknotes/wiki/FSA-MPI-Resourcing-Discovery-6-Sprint-5). 
 
 The focus of the final sprint has been **writing up** and polishing the discovery outputs so they are in a good state to handover for the next (post-discovery) stage of delivery. 
 
@@ -18,7 +18,7 @@ These changes are helping to focus the process and tool on capturing critical in
 
 We've tried out a few new approaches on this discovery since the team explored [Timesheeting](https://github.com/notbinary/fsa-weeknotes/wiki#meat-plant-inspections), including the organisation of the discovery outputs in the project wiki. We produce a lot of content which it's easy to get lost with. So it's important that whoever takes the work forward can easily navigate the assets and understand how they fit together. A **handover and walkthrough** with the client this week has helped bring that all together, reinforce the knowledge transfer and hopefully avoid duplication of effort when the business is ready to build on the discovery work. 
 
-Finally, the next (last?) big thing for the project has been the wrap-up day, with final [show and tell](), [retrospective](https://github.com/notbinary/fsa-inspections/wiki/Retrospectives#full-discovery-retrospective) and [service assessment](https://github.com/notbinary/fsa-inspections/wiki/service-assessment).  The team carried out a **self-assessment** to support the latter (which included FSA and external assessors). That was a useful process to make time during the intense pace of the discovery to take stock, reflect and pull together the findings in a coherent way. 
+Finally, the next (last?) big thing for the project has been the wrap-up day, with final [show and tell](https://github.com/notbinary/fsa-inspections/wiki/show-and-tells), [retrospective](https://github.com/notbinary/fsa-inspections/wiki/Retrospectives#full-discovery-retrospective) and [service assessment](https://github.com/notbinary/fsa-inspections/wiki/service-assessment).  The team carried out a **self-assessment** to support the latter (which included FSA and external assessors). That was a useful process to make time during the intense pace of the discovery to take stock, reflect and pull together the findings in a coherent way. 
 
 ## What happens next
 
