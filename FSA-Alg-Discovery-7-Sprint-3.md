@@ -23,7 +23,7 @@ The other major output from this week is the creation of a survey that we will b
 
 ## Next week
 
-Our next working week will be w/c 6th January 2020. Fortunately we have been able to complete most our user research this side of Xmas, but there will be two or three 'mop up' interviews we have booked early in the new year. ill have finished most of our user research Main focus this week will be speaking to more users and stakeholders. 
+Our next working week will be w/c 6th January 2020. Fortunately we have been able to complete most our user research this side of Xmas, but there will be two or three 'mop up' interviews we have booked early in the new year. 
 
 Our main focus when we return after the Xmas break will be to analyse and reflect on all the interviews and research we have been doing over the last three weeks, drawing out insights and trends. The team have booked a couple of 'off site' days to allow us to do this in a dedicated space - so expect large amounts of caffeine and biscuits to be consumed! 
 
