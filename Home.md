@@ -142,3 +142,5 @@ Local Authorities ensure that food businesses are compliant through various meas
 ### Discovery
 
 [D7:S1](FSA-Alg-Discovery-7-Sprint-1) (02/12/19-06/12/19)
+[D7:S2](FSA-Alg-Discovery-7-Sprint-2)
+[D7:S3](FSA-Alg-Discovery-7-Sprint-3)
