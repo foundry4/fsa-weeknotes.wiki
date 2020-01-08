@@ -8,7 +8,7 @@ NB: We have a few [rules](Weeknote-rules) to ensure we remain mindful of what we
 
 The Incidents Management Service **detects, prevents, receives, investigates and manages** incidents following an actual or potential threat to the safety, quality or integrity of food and/or animal feed.
 
-[Wiki here](https://www.google.co.uk)
+[Wiki here](https://fsa-incidents.herokuapp.com/)
 
 ### Discovery
 
@@ -42,6 +42,8 @@ The Incidents Management Service **detects, prevents, receives, investigates and
 
 The HR & Finance Service provide human resource and financial management services for the Food Standards Agency.
 
+[Wiki here](https://fsa-hr-finance.herokuapp.com/)
+
 ### Discovery
 
 [D2:S2](FSA-HR-Finance-2-Sprint-2) (02/09/19 - 06/09/19)
@@ -57,6 +59,8 @@ The HR & Finance Service provide human resource and financial management service
 ### Timesheeting Discovery
 
 The timesheeting service helps the FSA capture time and activity related to inspection duties carried out at the meat plants, which is used to ensure they are accurately charged and paid for.
+
+[Wiki here](https://fsa-timesheeting.herokuapp.com/)
 
 [D3:S1](FSA-MPI-Discovery-3-Sprint-1) (19/08/19 - 23/08/19)
 
@@ -82,6 +86,8 @@ The timesheeting service helps the FSA capture time and activity related to insp
 
 ### Resourcing (SOR & Rota) Discovery 
 
+[Wiki here](https://github.com/notbinary/fsa-inspections/wiki)
+
 [D6:S1](FSA-MPI-Resourcing-Discovery-6-Sprint-1) (04/11/19-09/10/19)
 
 [D6:S2](FSA-MPI-Resourcing-Discovery-6-Sprint-2) (11/11/19-14/10/19)
@@ -99,6 +105,8 @@ The timesheeting service helps the FSA capture time and activity related to insp
 
 The Food Business Registration Service signposts people to Council services where they can register a business if you want to carry out any ‘food operations’. It is currently run from [GOV.UK](https://www.gov.uk/food-business-registration). 
 
+[Wiki here](https://fsa-registrations.herokuapp.com/)
+
 ### Discovery
 
 [D4:S1](FSA-RAFB-Discovery-4-Sprint-1) (09/09/19-13/09/19)
@@ -112,6 +120,7 @@ The Food Business Registration Service signposts people to Council services wher
 ## Local Authority Food Safety Data
 
 Local Authorities ensure that food businesses are compliant through various measures such as support visits, inspections and written warnings. 
+_NB: This was a written report, therefore, no wiki._
 
 ### Discovery
 
@@ -131,6 +140,8 @@ Local Authorities ensure that food businesses are compliant through various meas
 
 ## Report a Food Problem
 
+[Wiki here](https://github.com/notbinary/fsa-rafp/wiki)
+
 ### Discovery
 
 [D6:S1](FSA-RAFP-Discovery-5-Sprint-1) (25/11/19-29/11/19)
@@ -140,6 +151,8 @@ Local Authorities ensure that food businesses are compliant through various meas
 [D6:S3](FSA-RAFP-Discovery-5-Sprint-3) (09/12/19-13/12/19)
 
 ## Report an Allergic Reaction
+
+[Wiki here](https://github.com/notbinary/fsa-allergens/wiki)
 
 ### Discovery
 
