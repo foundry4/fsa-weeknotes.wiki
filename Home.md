@@ -158,5 +158,7 @@ The wiki can be found [here](https://github.com/notbinary/fsa-allergens/wiki)
 ### Discovery
 
 [D7:S1](FSA-Alg-Discovery-7-Sprint-1) (02/12/19-06/12/19)
-[D7:S2](FSA-Alg-Discovery-7-Sprint-2)
-[D7:S3](FSA-Alg-Discovery-7-Sprint-3)
+
+[D7:S2](FSA-Alg-Discovery-7-Sprint-2) (09/12/19-13/12/19)
+
+[D7:S3](FSA-Alg-Discovery-7-Sprint-3) (16/12/19-20/12/19)
