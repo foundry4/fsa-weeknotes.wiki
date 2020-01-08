@@ -42,7 +42,7 @@ The wiki can be found [here](https://fsa-incidents.herokuapp.com/).
 
 The HR & Finance Service provide human resource and financial management services for the Food Standards Agency.
 
-The wiki can be found [here](https://fsa-hr-finance.herokuapp.com/)
+The wiki can be found [here](https://fsa-hr-finance.herokuapp.com/).
 
 ### Discovery
 
@@ -60,7 +60,7 @@ The wiki can be found [here](https://fsa-hr-finance.herokuapp.com/)
 
 The timesheeting service helps the FSA capture time and activity related to inspection duties carried out at the meat plants, which is used to ensure they are accurately charged and paid for.
 
-The wiki can be found [here](https://fsa-timesheeting.herokuapp.com/)
+The wiki can be found [here](https://fsa-timesheeting.herokuapp.com/).
 
 [D3:S1](FSA-MPI-Discovery-3-Sprint-1) (19/08/19 - 23/08/19)
 
@@ -86,7 +86,7 @@ The wiki can be found [here](https://fsa-timesheeting.herokuapp.com/)
 
 ### Resourcing (SOR & Rota) Discovery 
 
-The wiki can be found [here](https://github.com/notbinary/fsa-inspections/wiki)
+The wiki can be found [here](https://github.com/notbinary/fsa-inspections/wiki).
 
 [D6:S1](FSA-MPI-Resourcing-Discovery-6-Sprint-1) (04/11/19-09/10/19)
 
@@ -105,7 +105,7 @@ The wiki can be found [here](https://github.com/notbinary/fsa-inspections/wiki)
 
 The Food Business Registration Service signposts people to Council services where they can register a business if you want to carry out any ‘food operations’. It is currently run from [GOV.UK](https://www.gov.uk/food-business-registration). 
 
-The wiki can be found [here](https://fsa-registrations.herokuapp.com/)
+The wiki can be found [here](https://fsa-registrations.herokuapp.com/).
 
 ### Discovery
 
@@ -141,7 +141,7 @@ _NB: This was a written report, therefore, no wiki._
 
 ## Report a Food Problem
 
-The wiki can be found [here](https://github.com/notbinary/fsa-rafp/wiki)
+The wiki can be found [here](https://github.com/notbinary/fsa-rafp/wiki).
 
 ### Discovery
 
@@ -153,7 +153,7 @@ The wiki can be found [here](https://github.com/notbinary/fsa-rafp/wiki)
 
 ## Report an Allergic Reaction
 
-The wiki can be found [here](https://github.com/notbinary/fsa-allergens/wiki)
+The wiki can be found [here](https://github.com/notbinary/fsa-allergens/wiki).
 
 ### Discovery
 
