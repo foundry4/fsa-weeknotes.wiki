@@ -8,7 +8,7 @@ NB: We have a few [rules](Weeknote-rules) to ensure we remain mindful of what we
 
 The Incidents Management Service **detects, prevents, receives, investigates and manages** incidents following an actual or potential threat to the safety, quality or integrity of food and/or animal feed.
 
-The wiki can be found [here](https://fsa-incidents.herokuapp.com/)
+The wiki can be found [here](https://fsa-incidents.herokuapp.com/).
 
 ### Discovery
 
