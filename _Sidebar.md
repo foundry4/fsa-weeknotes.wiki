@@ -69,3 +69,4 @@
 - [D7:S1](FSA-Alg-Discovery-7-Sprint-1)
 - [D7:S2](FSA-Alg-Discovery-7-Sprint-2)
 - [D7:S3](FSA-Alg-Discovery-7-Sprint-3)
+- [D7:S4](FSA-Alg-Discovery-7-Sprint-4)
