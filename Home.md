@@ -164,3 +164,5 @@ The wiki can be found [here](https://github.com/notbinary/fsa-allergens/wiki).
 [D7:S3](FSA-Alg-Discovery-7-Sprint-3) (16/12/19-20/12/19)
 
 [D7:S4](FSA-Alg-Discovery-7-Sprint-4) (06/01/20-10/01/20)
+
+[D7:S5](FSA-Alg-Discovery-7-Sprint-5) (13/01/20-17/01/20)
