@@ -167,6 +167,8 @@ The wiki can be found [here](https://github.com/notbinary/fsa-allergens/wiki).
 
 [D7:S5](FSA-Alg-Discovery-7-Sprint-5) (13/01/20-17/01/20)
 
+[D7:S6](FSA-Alg-Discovery-7-Sprint-6) (20/01/20-24/01/20)
+
 ## Digital Badges
 
 The wiki can be found [here](https://github.com/notbinary/fsa-digital-badges/wiki).
