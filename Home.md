@@ -176,3 +176,11 @@ The wiki can be found [here](https://github.com/notbinary/fsa-digital-badges/wik
 ### Discovery
 
 D8:S1
+
+## Field Ops Inspections
+
+The wiki can be found [here](https://github.com/notbinary/fsa-fieldops-inspections/wiki).
+
+### Discovery
+
+D9:S1
