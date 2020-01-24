@@ -76,3 +76,7 @@
 **Digital Badges**
 
 - D8:S1
+
+**Field Ops Inspections**
+
+- D9:S1
