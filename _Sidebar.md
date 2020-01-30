@@ -31,7 +31,7 @@
 - [D3:S8](FSA-MPI-Timesheeting-Prototyping-Sprint-2)
 - [D3:S9](FSA-MPI-Timesheeting-Prototyping-Sprint-3)
 - [D3:S10](FSA-MPI-Timesheeting-Prototyping-Sprint-4)
-- [Service Assessment](FSA-MPI-Timesheeting-%7C-Service-Assessment)
+- [Service Assessment](https://github.com/notbinary/fsa-timesheeting/wiki/service-assessment)
 
 *Resourcing (SOR & Rota)*
 - [D6:S1](FSA-MPI-Resourcing-Discovery-6-Sprint-1)
@@ -40,6 +40,7 @@
 - [D6:S4](FSA-MPI-Resourcing-Discovery-6-Sprint-4)
 - [D6:S5](FSA-MPI-Resourcing-Discovery-6-Sprint-5)
 - [D6:S6](FSA-MPI-Resourcing-Discovery-6-Sprint-6)
+- [Service Assessment](https://github.com/notbinary/fsa-inspections/wiki/service-assessment)
 
 **Food Business Registration**
 
