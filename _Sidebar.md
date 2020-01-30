@@ -1,4 +1,4 @@
-**Incidents Management**
+**[Incidents Management](https://github.com/notbinary/fsa-weeknotes/wiki#incidents-management)**
 
 - [D1:S1](FSA-IMS-Discovery-1-Sprint-1)
 - [D1:S2](FSA-IMS-Discovery-1-Sprint-2)
@@ -13,14 +13,14 @@
 - [P1:S5](FSA-IMS-Prototyping-1-Sprint-5)
 - [P1:S6](FSA-IMS-Prototyping-1-Sprint-6)
 
-**HR & Finance**
+**[HR & Finance](https://github.com/notbinary/fsa-weeknotes/wiki#hr--finance)**
 
 - [D2:S2](FSA-HR-Finance-2-Sprint-2)
 - [D2:S3](FSA-HR-Finance-2-Sprint-3)
 
 **Meat Plant Inspections**
 
-*Timesheeting*
+*[Timesheeting](https://github.com/notbinary/fsa-weeknotes/wiki#timesheeting-discovery)*
 - [D3:S1](FSA-MPI-Discovery-3-Sprint-1)
 - [D3:S2](FSA-MPI-Discovery-3-Sprint-2)
 - [D3:S3](FSA-MPI-Discovery-3-Sprint-3)
@@ -33,7 +33,7 @@
 - [D3:S10](FSA-MPI-Timesheeting-Prototyping-Sprint-4)
 - [Service Assessment](https://github.com/notbinary/fsa-timesheeting/wiki/service-assessment)
 
-*Resourcing (SOR & Rota)*
+*[Resourcing (SOR & Rota)](https://github.com/notbinary/fsa-weeknotes/wiki#resourcing-sor--rota-discovery)*
 - [D6:S1](FSA-MPI-Resourcing-Discovery-6-Sprint-1)
 - [D6:S2](FSA-MPI-Resourcing-Discovery-6-Sprint-2)
 - [D6:S3](FSA-MPI-Resourcing-Discovery-6-Sprint-3)
@@ -42,14 +42,14 @@
 - [D6:S6](FSA-MPI-Resourcing-Discovery-6-Sprint-6)
 - [Service Assessment](https://github.com/notbinary/fsa-inspections/wiki/service-assessment)
 
-**Food Business Registration**
+**[Food Business Registration](https://github.com/notbinary/fsa-weeknotes/wiki#food-business-registration)**
 
 - [D4:S1](FSA-RAFB-Discovery-4-Sprint-1)
 - [D4:S2](FSA-RAFB-Discovery-4-Sprint-2)
 - [D4:S3](FSA-RAFB-Discovery-4-Sprint-3)
 - [D4:S4](FSA-RAFB-Discovery-4-Sprint-4)
 
-**Local Authority Food Safety Data**
+**[Local Authority Food Safety Data](https://github.com/notbinary/fsa-weeknotes/wiki#local-authority-food-safety-data)**
 
 - [D5:S1](FSA-LADATA-Discovery-5-Sprint-1)
 - [D5:S2](FSA-LADATA-Discovery-5-Sprint-2)
@@ -59,13 +59,13 @@
 - [D5:S6](FSA-LADATA-Discovery-5-Sprint-6)
 - [D5:S7](FSA-LADATA-Discovery-5-Sprint-7)
 
-**Report a Food Problem**
+**[Report a Food Problem](https://github.com/notbinary/fsa-weeknotes/wiki#report-a-food-problem)**
 
 - [D6:S1](FSA-RAFP-Discovery-5-Sprint-1)
 - [D6:S2](FSA-RAFP-Discovery-5-Sprint-2)
 - [D6:S3](FSA-RAFP-Discovery-5-Sprint-3)
 
-**Allergens**
+**[Allergens](https://github.com/notbinary/fsa-weeknotes/wiki#report-an-allergic-reaction)**
 
 - [D7:S1](FSA-Alg-Discovery-7-Sprint-1)
 - [D7:S2](FSA-Alg-Discovery-7-Sprint-2)
@@ -74,10 +74,10 @@
 - [D7:S5](FSA-Alg-Discovery-7-Sprint-5)
 - [D7:S6](FSA-Alg-Discovery-7-Sprint-6)
 
-**Digital Badges**
+**[Digital Badges](https://github.com/notbinary/fsa-weeknotes/wiki#digital-badges)**
 
 - D8:S1
 
-**Field Ops Inspections**
+**[Field Ops Inspections](https://github.com/notbinary/fsa-weeknotes/wiki#field-ops-inspections)**
 
 - D9:S1
