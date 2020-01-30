@@ -60,7 +60,7 @@ The wiki can be found [here](https://fsa-hr-finance.herokuapp.com/).
 
 The timesheeting service helps the FSA capture time and activity related to inspection duties carried out at the meat plants, which is used to ensure they are accurately charged and paid for.
 
-The wiki can be found [here](https://fsa-timesheeting.herokuapp.com/).
+The wiki can be found [here](https://github.com/notbinary/fsa-timesheeting/wiki).
 
 [D3:S1](FSA-MPI-Discovery-3-Sprint-1) (19/08/19 - 23/08/19)
 
@@ -82,7 +82,7 @@ The wiki can be found [here](https://fsa-timesheeting.herokuapp.com/).
 
 [D3:S10](FSA-MPI-Timesheeting-Prototyping-Sprint-3) (21/10/19-25/10/19)
 
-[Service Assessment](FSA-MPI-Timesheeting-%7C-Service-Assessment) 
+[Service Assessment](https://github.com/notbinary/fsa-timesheeting/wiki/service-assessment) 
 
 ### Resourcing (SOR & Rota) Discovery 
 
@@ -99,6 +99,8 @@ The wiki can be found [here](https://github.com/notbinary/fsa-inspections/wiki).
 [D6:S5](FSA-MPI-Resourcing-Discovery-6-Sprint-5) (02/12/19-06/12/19)
 
 [D6:S6](FSA-MPI-Resourcing-Discovery-6-Sprint-6) (09/12/19-20/12/19)
+
+[Service Assessment](https://github.com/notbinary/fsa-inspections/wiki/service-assessment)
 
 
 ## Food Business Registration
