@@ -13,7 +13,7 @@ The key question for Phase 2 is 'How can an FSA reporting solution meet the user
 
 You can see a one page overview of what the team will be doing over the next five weeks in the following attachment:
 
-![Phase 2 summary](uploads/One_page_summary_for_Phase_2.pdf)
+[Phase 2 summary](uploads/One_page_summary_for_Phase_2.pdf)
 
 We started the week with the excellent news that the team had passed it's internal service assessment! We received a useful set of detailed observations and suggested
 
