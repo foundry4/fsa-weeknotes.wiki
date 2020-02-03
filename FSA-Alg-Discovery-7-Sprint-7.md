@@ -21,11 +21,13 @@ You can read the report in the link below:
 
 [Service assessment](uploads/Food_Allergy_Reporting_Discovery_-_service_assessment_final.pdf)
 
-Rohela led the team through a business requirements session. We gathered some of the business requirements in Phase 1. However, the purpose of this 'follow up' session was really to dig deeper and challenge some of the understanding and assumptions we started with seven weeks ago. The team's knowledge and thinking is becoming a lot more refined at this stage. So it was a good time to revisit some of the fundamental questions, including:
+Rohela led the team through a business requirements session. We gathered some of the business requirements in Phase 1. The purpose of this 'follow up' session (to the initial requirements gathering in Phase 1) was really to dig deeper and challenge some of the understanding and assumptions we started with seven weeks ago. The team's knowledge and thinking is becoming a lot more refined at this stage. So it was a good time to revisit some of the fundamental questions, including:
 
 * What data/information does the FSA _actually_ need and what will the additional data allow it to do that it cannot currently?
 * What impact would a reporting solution have on the FSA/local authority relationship? 
-* What will be the impact on the existing Report A Food Problem service?
+* What will be the impact of a new reporting solution on the existing Report A Food Problem service?
+
+Outputs from the session really helps to provide a framework for the team to move through this second phase. 
 
 
 ## Next week
