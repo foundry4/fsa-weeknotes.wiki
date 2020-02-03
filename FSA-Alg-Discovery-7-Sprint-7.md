@@ -1,31 +1,22 @@
 # D7:S7 (27/01/20 - 31/01/20)
 
-## This week
+## Last week
 
-This week we have formally be taking a short pause between Phase One and Phase Two next week. During this time we have undertaken:
+Last week we formally kicked off Phase 2 of our Discovery. 
 
-* Formal presentation of Phase One findings and emerging ideas to the Business Sponsors 
-* Service assessment 
-* Extended Show and Tell to the wider stakeholder community. 
+In Phase One, we were looking to answer:
 
-Each session allowed us to talk about the last five weeks work (Phase One) in depth. It has been useful to get feedback from different stakeholders and provide challenge some of our work - always in a friendly manner we're pleased to add! On the whole, the sessions have gone well. 
+* Is there a user need to report allergic reactions to food? (yes)
+* Do the current reporting solutions available meet that need? (no)
 
-Perhaps the critical takeaway from our work to date is that our research has confirmed that people DO want to report when they have had an allergic reaction to food. So there is a clear user need. 
+The key question for Phase 2 is 'How can an FSA reporting solution meet the user need whilst meeting the FSA's need for more information about people living with allergic reactions to food'?
 
-Other themes our presentations have covered in terms of key findings are:
+You can see a one page overview of what the team will be doing over the next five weeks in the following attachment:
 
-* Awareness
-* Behaviours of organisations
-* Consumer behaviour 
-* Data
-* Potential reporting solution 
+![Phase 2 summary](uploads/One_page_summary_for_Phase_2.pdf)
 
-Currently we believe there are two types of ideas worth exploring in more detail:
+We started the week with the excellent news that the team had passed it's internal service assessment! We received a useful set of detailed observations and suggested
 
-* A formal solution could be an FSA owned service/tool that is easily discoverable and easy to use
-* An informal solution would be more light touch, using a combination of approaches e.g. proactively scanning (and responding to ) comments in social media, working more closely with  third parties to stimulate and incorporate innovative ways of collecting data e.g. iwaspoisoned.com. 
-
-We'll be exploring these ideas in more detail in Phase Two. 
 
 ## Next week
 
