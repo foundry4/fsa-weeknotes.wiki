@@ -29,7 +29,20 @@ Rohela led the team through a business requirements session. We gathered some of
 
 Outputs from the session really helps to provide a framework for the team to move through this second phase. 
 
+Ensuring a new reporting solution is easy to find will be critical to encourage take up amongst the user community.  We've started to look into how existing FSA online services currently make themselves 'discoverable' via search engines (Google, Bing). We've also spoken to representatives from the National Careers Service and BEIS to understand what they have been doing in this space. More about this next week.. 
+
 
 ## Next week
+
+We'll be continuing on a number of areas that we started on last week, including:
+
+* establishing data rules
+* exploring discoverability considerations
+* thinking about service design principles
+
+On Tuesday we have a meeting with the Industry Exchange Group - essentially a self-selected community of food business operators (FBOs) including Pret, Greggs, Nandos and Dominos. Partly a relationship building opportunity (particularly for any potential Alpha work), this is a good opportunity for the team to prober a bit deeper into the FBO-related findings from Phase One. 
+
+Weekly Show and Tells re-commence in the weekly Wednesday time slot too. Hopefully see you there. 
+
 
 
