@@ -1,3 +1,5 @@
+# D8:S1 (27/01/20 - 31/01/20)
+
 **This week**
 
 The team Ema, Zoe and Paul travelled to Cardiff to meet Jayne, the FSA product owner. This first week was all about gathering information, learning and lining up stakeholder interview sessions. 
