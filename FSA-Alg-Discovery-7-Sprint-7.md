@@ -15,7 +15,12 @@ You can see a one page overview of what the team will be doing over the next fiv
 
 [Phase 2 summary](uploads/One_page_summary_for_Phase_2.pdf)
 
-We started the week with the excellent news that the team had passed it's internal service assessment! We received a useful set of detailed observations and suggested
+We started the week with the excellent news that the team had passed it's internal service assessment! We received a useful set of detailed observations and suggestions from the assessment panel about where the team had done well and recommendations for things they should consider for Phase 2. 
+
+You can see that in the link below:
+
+[Service assessment](uploads/Food_Allergy_Reporting_Discovery_-_service_assessment_final.pdf)
+
 
 
 ## Next week
