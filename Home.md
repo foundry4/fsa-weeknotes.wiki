@@ -188,4 +188,4 @@ The wiki can be found [here](https://github.com/notbinary/fsa-fieldops-inspectio
 
 ### Discovery
 
-D9:S1
+[D9:S1](FSA-FieldOps-Inspections-Discovery-9-Sprint-1.md)
