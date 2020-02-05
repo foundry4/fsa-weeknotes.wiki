@@ -82,4 +82,4 @@
 
 **[Field Ops Inspections](https://github.com/notbinary/fsa-weeknotes/wiki#field-ops-inspections)**
 
-- D9:S1
+- [D9:S1](FSA-FieldOps-Inspections-Discovery-9-Sprint-1.md)
