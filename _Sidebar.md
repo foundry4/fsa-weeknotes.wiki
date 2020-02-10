@@ -74,6 +74,7 @@
 - [D7:S5](FSA-Alg-Discovery-7-Sprint-5)
 - [D7:S6](FSA-Alg-Discovery-7-Sprint-6)
 - [D7:S7](FSA-Alg-Discovery-7-Sprint-7)
+- [D7:S7](FSA-Alg-Discovery-7-Sprint-8)
 
 **[Digital Badges](https://github.com/notbinary/fsa-weeknotes/wiki#digital-badges)**
 
