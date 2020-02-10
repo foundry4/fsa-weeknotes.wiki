@@ -16,12 +16,32 @@ We've been exploring how the FSA can improve both its search engine rankings and
 
 ## Next week
 
-Last week will be continuing on a number of areas that we started on last week, including:
+This week we started conducting impact assessments against each of the possible options to support a reporting solution - currently nine variations. This is quite a long process. For each of the options, we have to think about how each one would play out against a number of different elements, including:
 
-* establishing data rules
-* exploring discoverability considerations
-* thinking about service design principles
+* Development considerations
+* Maintenance considerations
+* Data standardisation
+* Data quality
+* GDPR + data security
+* Discoverability and awareness
+* Cost 
+* FSA control (ownership)
+* Ability to provide FSA metrics
+* Considerations for/impact on a potential investigation aspects, including reporting on outcomes to users
+* Consumer trust / legitimacy
+* Anonymity considerations
+* Multichannel opportunities
+* Impact on local authorities 
 
-On Tuesday we have a meeting 
+Ultimately, we will be seeking to assess how well each option meets the needs of users, the FSA and local authorities. We'll be continuing this work through next week.
 
-Weekly Show and Tells re-commence in the weekly Wednesday time slot too. Hopefully see you there. 
+Additional work we'll be undertaking includes:
+
+* Testing data requirements to wider stakeholders
+* Start creating an epic user story
+* Widen out the discoverability considerations to FSA ODD community i.e. how can the learnings from this Discovery be applied to other FSA online services
+* Look at the options for the ‘non-reporting’ data collections routes e.g. conducting an annual survey with users to get information
+
+
+
+
