@@ -1,5 +1,8 @@
 Show & Tell: [Slides](https://drive.google.com/open?id=17EhLqRGO4Rw3eq9a9-lww0yZtli3N-aX8rali4d3XvM) & [Video](https://vimeo.com/389963680)
 
+***
+
+
 ## This week (3-7 Feb)
 
 Having established a high-level view of the scope in the previous week, Sprint 2 has been focused on preparing for user interviews, filling in background research and mapping the tooling landscape.
