@@ -79,7 +79,7 @@
 **[Digital Badges](https://github.com/notbinary/fsa-weeknotes/wiki#digital-badges)**
 
 - [D8:S1](FSA-Digital-Badges-Discovery-8-Sprint-1)
-- D8:S2
+- [D8:S2](FSA-Digital-Badges-Discovery-8-Sprint-2)
 
 **[Field Ops Inspections](https://github.com/notbinary/fsa-weeknotes/wiki#field-ops-inspections)**
 
