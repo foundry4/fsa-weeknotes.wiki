@@ -191,3 +191,5 @@ The wiki can be found [here](https://github.com/notbinary/fsa-fieldops-inspectio
 ### Discovery
 
 [D9:S1](FSA-Field-Ops-Inspection-Discovery-9-Sprint-1)
+
+[D9:S2](FSA-Field-Ops-Inspection-Discovery-9-Sprint-2)
