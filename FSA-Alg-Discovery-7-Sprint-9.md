@@ -5,11 +5,10 @@
 The team are currently impacting assessing nine ideas, presented at the end of Phase One. Ideas 1-5 involve an FSA-owned reporting tool, whilst ideas 6-9 involve obtaining data from other methods.
 
 * Ideas 1 - 4: Creation of a new, stand alone reporting tool, with variations
-* Idea 5: Create a new reporting form and host it on the existing Report A Food Problem tool to meet both user and FSA needs (and local authority needs) regarding food allergy reporting
-* Idea 6: FBOs sharing their information (reported to them by users) with FSA
-* Idea 7: LAs sharing their information (reported to them by users) with FSA
-* Idea 8: NHS sharing their information (reported to them by users) with FSA
-* Idea 9: Conducting regular, targeted user surveys
+* Idea 5: FBOs sharing their information (reported to them by users) with FSA
+* Idea 6: LAs sharing their information (reported to them by users) with FSA
+* Idea 7: NHS sharing their information (reported to them by users) with FSA
+* Idea 8: Conducting regular, targeted user surveys
 
 The ideas are not necessarily mutually exclusive i.e. FSA may decide to adopt two or more options to get the data it requires and provide a reporting tool for users.
 
