@@ -2,7 +2,7 @@
 
 ## Last week
 
-The team are currently impacting assessing nine ideas, presented at the end of Phase One. Ideas 1-5 involve an FSA-owned reporting tool, whilst ideas 6-9 involve obtaining data from other methods.
+The team are currently impacting assessing eight ideas, presented at the end of Phase One. Ideas 1-4 involve an FSA-owned reporting tool, whilst ideas 5-8 involve obtaining data from other methods.
 
 * Ideas 1 - 4: Creation of a new, stand alone reporting tool, with variations
 * Idea 5: FBOs sharing their information (reported to them by users) with FSA
