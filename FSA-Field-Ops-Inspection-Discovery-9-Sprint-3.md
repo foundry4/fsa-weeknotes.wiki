@@ -15,7 +15,9 @@ When an inspection throws up a number of issues, there is a knock-on for other s
 
 Coupled with a diaspora of local tooling (used in the gaps between inspections systems provisioned by the FSA), there are workload management pressure points at play. How far they can be alleviated remains to be seen. 
 
-At the same time we're gathering evidence to validate some of our working assumptions. A key hypothesis is that there is a common lifecycle for inspections. There's more to test on this, but based on audit and dairy research so far, it feels increasingly true. A broadly consistent framework (even if the subject matter detail is different) is going to be fundamental to build on commonalities.
+In parallel to the Dairy research, we've also had a useful briefing on how [Audits](https://docs.google.com/presentation/d/1TIYlMVhG92YjLR5XRWRkKtmFX1TDfK2CMsIAarFQyXw/edit#slide=id.g7e01cb868b_0_0) works. This provides some helpful context for comparing with UAI and other inspection areas. It has surfaced potential commonalities with and - perhaps more importantly - differences from other service areas. A challenge is going to be finding the right level of 'lowest common denominator' to define a consistent service framework, while still honouring the nuances of specific inspection domains. 
+
+As we progress, we're gathering evidence to validate some of our working assumptions. A key hypothesis is that there is a common lifecycle for inspections. There's more to test on this, but based on audit and dairy research so far, it feels increasingly true. A broadly consistent framework (even if the subject matter detail is different) is going to be fundamental to build on commonalities.
 
 ## Next week (17-21 Feb)
 
