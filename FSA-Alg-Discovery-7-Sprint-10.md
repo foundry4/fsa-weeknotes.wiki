@@ -4,7 +4,7 @@
 
 The team have now completed our impact assessment of all the eight options, as mentioned in the previous week note. 
 
-Critically, we worked through these options with FSA-team members to ensure they agreed with our views. We made some changes very cordially (no blood was spilt!) then rag rated each option as to how well they met:
+Critically, we worked through these options with FSA-team members to ensure they agreed with our initial draft responses. I'm happy to report that some changes were made very cordially (no blood was spilt!) then we collectively rag rated each option as to how well they met:
 
 * User needs
 * FSA needs
