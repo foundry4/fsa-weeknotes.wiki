@@ -90,3 +90,4 @@
 - [D9:S1](FSA-Field-Ops-Inspection-Discovery-9-Sprint-1)
 - [D9:S2](FSA-Field-Ops-Inspection-Discovery-9-Sprint-2)
 - [D9:S3](FSA-Field-Ops-Inspection-Discovery-9-Sprint-3)
+- [D9:S4](FSA-Field-Ops-Inspection-Discovery-9-Sprint-4)
