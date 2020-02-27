@@ -204,3 +204,5 @@ The wiki can be found [here](https://github.com/notbinary/fsa-fieldops-inspectio
 [D9:S2](FSA-Field-Ops-Inspection-Discovery-9-Sprint-2) (03/02/20 - 07/02/20)
 
 [D9:S3](FSA-Field-Ops-Inspection-Discovery-9-Sprint-3) (10/02/20 - 14/02/20)
+
+[D9:S4](FSA-Field-Ops-Inspection-Discovery-9-Sprint-4) (17/02/20 - 21/02/20)
