@@ -193,6 +193,8 @@ The wiki can be found [here](https://github.com/notbinary/fsa-digital-badges/wik
 
 [D8:S4](FSA-Digital-Badges-Discovery-8-Sprint-4) (17/02/20 - 21/02/20)
 
+[D8:S5](FSA-Digital-Badges-Discovery-8-Sprint-5) (24/02/20 - 28/02/20)
+
 ## Field Ops Inspections
 
 The wiki can be found [here](https://github.com/notbinary/fsa-fieldops-inspections/wiki).
