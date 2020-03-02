@@ -16,5 +16,5 @@ The assessment was carried out in the Food Standards Agency, Clive House, London
 ### Assessment Outcome: 
 Proceed to Phase Two of Discovery with recommendations
 
-You can read the full assessment [Uploaded file](uploads/food_allergy_reporting_discovery_service_assessment_final.pdf)
+You can read the [full assessment report](uploads/food_allergy_reporting_discovery_service_assessment_final.pdf)
 
