@@ -4,12 +4,16 @@
 
 The team have commenced the new discovery well.  
 
-After a couple of days orientating ourselves to the new world of SFBB (the core team also just finished the Food Allergy Reporting Discovery at the end of last week), we had had a great kick off session with all the key stakeholders. Key points covered were:
+After a couple of days orientating ourselves to the new world of SFBB (the core team also just finished the Food Allergy Reporting Discovery at the end of last week), we had had a great kick off session with all the key stakeholders. 
+
+Key points covered were:
 
 * Introducing the team and stakeholder group
 * Ensure clarity on what we are here to do
 * Talk through roles, responsibilities and ways of working
 * Plus, we also discussed and agreed core service users and stakeholders for us to target as part of our research
+
+Crucially (and thankfully!) all attendees agreed that the scope of this discovery is 'to explore the existing SFBB service, end to end, to understand the existing user experience and how it can be improved'. 
 
 Rohela led the team through a workshop to help provide the Notbinary team members with an understanding of the business context including business requirements. 
 
@@ -21,12 +25,14 @@ Key areas we covered in this workshop were:
 * Process 
 * Success measures 
 
-Kudos goes to Sandra, Lisa and David - all of whom have been extremely helpful in ensuring the NotBinary crew can move quickly
+Kudos goes to FSA team members - Sandra, Lisa and David - all of whom have been extremely helpful in ensuring the NotBinary crew can move quickly. 
 
 ## Next week
 
-We have taken the outputs from the mapping sessions and are creating a digital version of what some of the existing pathways are. These digital maps help us to ‘frame’ each stage of a possible journey or experience. As we progress through the interviews these maps provide a reference point for us to explore a lot deeper to understand user needs and ultimately how they may be best/better met. 
+Research is the central spine of any discovery, so it's important to get a solid research plan agreed early doors. Sue and Rohela will devising a plan early next week to do this. It will then need to agreed by Sandra and other members of the FSA representatives in the discovery team. 
 
-The interviews start in earnest next week. We are starting with a number of Local Authorities and then will progress on to other potential user groups, include consumers themselves – people who suffer from allergic reactions to food. 
+We'll then rapidly start arranging interviews and all the supporting material e.g. interview guides to help us start the user research in earnest as quickly as possible. 
 
-We'll let you know some of the early findings of these initial conversations at the next weeknote.
+Alison will also be joining the team as of next week to provide additional user research support and expertise. 
+
+Watch this space
