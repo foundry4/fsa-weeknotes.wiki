@@ -31,7 +31,7 @@ Kudos goes to FSA team members - Sandra, Lisa and David - all of whom have been 
 
 Research is the central spine of any discovery, so it's important to get a solid research plan agreed early doors. Sue and Rohela will devising a plan early next week to do this. It will then need to agreed by Sandra and other members of the FSA representatives in the discovery team. 
 
-We'll then rapidly start arranging interviews and all the supporting material e.g. interview guides to help us start the user research in earnest as quickly as possible. 
+We'll then rapidly start arranging interviews and all the supporting material e.g. interview guides to help us start the user research in earnest as quickly as possible. We have a great deal to cover in a short period of time. 
 
 Alison will also be joining the team as of next week to provide additional user research support and expertise. 
 
