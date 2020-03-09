@@ -11,7 +11,7 @@ After a couple of days orientating ourselves to the new world of SFBB (the core 
 * Talk through roles, responsibilities and ways of working
 * Plus, we also discussed and agreed core service users and stakeholders for us to target as part of our research
 
-Rohela led the team through a business requirements workshop to help provide the Notbinary team members with an understanding of the business context including business requirements. 
+Rohela led the team through a workshop to help provide the Notbinary team members with an understanding of the business context including business requirements. 
 
 Key areas we covered in this workshop were:
 
