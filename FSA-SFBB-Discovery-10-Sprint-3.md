@@ -40,5 +40,5 @@ We gleamed a significant amount of insight from the conversations. Some of the t
 
 ## Next week
 
-Due to 
+Due to disruption and sensitivities (particularly with FBOs) caused by the COVID-19, the discovery was paused on 24th March 2020. 
 
