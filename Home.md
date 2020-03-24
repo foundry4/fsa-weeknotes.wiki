@@ -222,3 +222,5 @@ The wiki can be found [here](https://github.com/notbinary/fsa-sfbb/wiki)
 [D10:S1](FSA-SFBB-Discovery-10-Sprint-1) (02/03/20 - 05/03/20)
 
 [D10:S2](FSA-SFBB-Discovery-10-Sprint-2) (09/03/20 - 13/03/20)
+
+[D10:S3](FSA-SFBB-Discovery-10-Sprint-3) (14/03/20 - 24/03/20)
