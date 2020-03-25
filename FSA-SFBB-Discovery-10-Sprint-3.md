@@ -22,7 +22,6 @@ Local authorities we spoke with were:
 * Hinckley Bosworth
 * Wakefield
 * South and Vale
-* Derby
 
 We gleamed a significant amount of insight from the conversations. Some of the take aways from a local authority perspective were:
 
