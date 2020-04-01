@@ -213,6 +213,8 @@ The wiki can be found [here](https://github.com/notbinary/fsa-fieldops-inspectio
 
 [D9:S4](FSA-Field-Ops-Inspection-Discovery-9-Sprint-4) (17/02/20 - 21/02/20)
 
+[Service Assessment](https://github.com/notbinary/fsa-fieldops-inspections/wiki/service-assessment)
+
 ## Safer Food, Better Business
 
 The wiki can be found [here](https://github.com/notbinary/fsa-sfbb/wiki)
@@ -224,3 +226,13 @@ The wiki can be found [here](https://github.com/notbinary/fsa-sfbb/wiki)
 [D10:S2](FSA-SFBB-Discovery-10-Sprint-2) (09/03/20 - 13/03/20)
 
 [D10:S3](FSA-SFBB-Discovery-10-Sprint-3) (14/03/20 - 24/03/20)
+
+## FCI & CCIR
+
+The wiki can be found [here](https://github.com/notbinary/fsa-fci-ccir/wiki).
+
+### Discovery
+
+[D11:S1](FSA-FCI-CCIR-Discovery-11-Sprint-1) (23/03/20 - 23/03/20)
+
+D11:S2 (30/03/20 - 03/04/20)
