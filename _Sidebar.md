@@ -100,6 +100,6 @@
 - [D10:S1](FSA-SFBB-Discovery-10-Sprint-1)
 - [D10:S2](FSA-SFBB-Discovery-10-Sprint-2)
 
-**[FCI & CCIR](https://github.com/notbinary/fsa-weeknotes/wiki#fci-ccir)**
+**[FCI & CCIR](https://github.com/notbinary/fsa-weeknotes/wiki#fci--ccir)**
 
 - [D11:S1](FSA-FCI-CCIR-Discovery-11-Sprint-1)
