@@ -103,3 +103,5 @@
 **[FCI & CCIR](https://github.com/notbinary/fsa-weeknotes/wiki#fci--ccir)**
 
 - [D11:S1](FSA-FCI-CCIR-Discovery-11-Sprint-1)
+- [D11:S2](FSA-FCI-CCIR-Discovery-11-Sprint-2)
+
