@@ -236,3 +236,5 @@ The wiki can be found [here](https://github.com/notbinary/fsa-fci-ccir/wiki).
 [D11:S1](FSA-FCI-CCIR-Discovery-11-Sprint-1) (23/03/20 - 23/03/20)
 
 [D11:S2](FSA-FCI-CCIR-Discovery-11-Sprint-2) (30/03/20 - 03/04/20)
+
+[D11:S3](FSA-FCI-CCIR-Discovery-11-Sprint-3) (06/04/20 - 09/04/20)
