@@ -20,6 +20,6 @@ We’ve got a session to review the work done on a blockchain trial for the CCIR
 
 Alongside this, we should be in a position to start baselining FCI data collection, identifying what is common across species along with specific variations. 
 
-We had a good round-up session pulling together the meat inspector interview learns this week, and we’ll be aiming to so the same for vet insights next week. It’ll be good then to share the emergent findings when show and tells resume on Friday. 
+We had a good round-up session pulling together the meat inspector interview learns this week, and we’ll be aiming to do the same for vet insights next week. It’ll be good then to share the emergent findings when Show and Tells resume on Friday. 
 
 
