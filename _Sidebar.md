@@ -106,3 +106,6 @@
 - [D11:S2](FSA-FCI-CCIR-Discovery-11-Sprint-2)
 - [D11:S3](FSA-FCI-CCIR-Discovery-11-Sprint-3)
 
+**[Meat Plant Approvals](https://github.com/notbinary/fsa-weeknotes/wiki#meat-plant-approvals)**
+
+- [D12:S1](FSA-Meat-Plant-Approvals-Sprint-1)
