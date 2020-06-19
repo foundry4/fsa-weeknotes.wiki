@@ -5,7 +5,7 @@ Show & Tell: [Slides](https://docs.google.com/presentation/d/1-W_zxtZ6jl5OGvnejq
 
 ## This week (10-19 Jun)
 
-Meat Plant Approvals is a new discovery for the team that has been working with the FSA York community. It’s a different domain to previous discoveries, and we welcome Paul McGuinness as our new FSA Product Owner (PO) and Paul Murray from Notbinary who is picking up the user research workstream. 
+Meat Plant Approvals is a new discovery for the team that has been working with the FSA York community over the last 10 months. It’s a different domain to previous discoveries, and we welcome Paul McGuinness as our new FSA Product Owner (PO) and Paul Murray from Notbinary who is picking up the user research workstream. 
 
 We actually snuck a couple of **orientation days** into the middle of the previous week - that helped give clear space for the scope briefing, a high level walkthrough of the core processes and related systems, and to coordinate and agree a working plan. It also gave time to identify and address gaps and resources needed to make progress, which meant we could hit the ground running in our first ‘proper’ week.
 
