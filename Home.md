@@ -245,3 +245,5 @@ The wiki can be found [here](https://github.com/notbinary/fsa-approvals/wiki).
 
 [D12:S1](FSA-Meat-Plant-Approvals-Sprint-1) (10/06/20 - 19/06/20)
 
+[D12:S2](FSA-Meat-Plant-Approvals-Sprint-2) (20/06/20 - 26/06/20)
+

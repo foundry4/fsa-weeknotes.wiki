@@ -109,3 +109,4 @@
 **[Meat Plant Approvals](https://github.com/notbinary/fsa-weeknotes/wiki#meat-plant-approvals)**
 
 - [D12:S1](FSA-Meat-Plant-Approvals-Sprint-1)
+- [D12:S2](FSA-Meat-Plant-Approvals-Sprint-2)
