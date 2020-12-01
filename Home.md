@@ -247,3 +247,8 @@ The wiki can be found [here](https://github.com/notbinary/fsa-approvals/wiki).
 
 [D12:S2](FSA-Meat-Plant-Approvals-Sprint-2) (20/06/20 - 26/06/20)
 
+## Field Ops Discoveries Overview
+
+The wiki can be found [here](https://github.com/foundry4/fsa-field-ops-discoveries-overview/wiki).
+
+[D13:S1](FSA-Field-Ops-Discoveries-Overview-Sprint-1) (dd/mm/yy - dd/mm/yy)
